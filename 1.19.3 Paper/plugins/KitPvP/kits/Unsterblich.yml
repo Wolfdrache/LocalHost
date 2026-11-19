@@ -1,0 +1,57 @@
+name: Unsterblich
+number: 4
+icon:
+  ==: org.bukkit.inventory.ItemStack
+  v: 3218
+  type: TOTEM_OF_UNDYING
+armor:
+  chestplate:
+    ==: org.bukkit.inventory.ItemStack
+    v: 3218
+    type: LEATHER_CHESTPLATE
+    meta:
+      ==: ItemMeta
+      meta-type: LEATHER_ARMOR
+      Unbreakable: true
+items:
+  '0':
+    ==: org.bukkit.inventory.ItemStack
+    v: 3218
+    type: STONE_SWORD
+    meta:
+      ==: ItemMeta
+      meta-type: UNSPECIFIC
+      Unbreakable: true
+  '40':
+    ==: org.bukkit.inventory.ItemStack
+    v: 3218
+    type: TOTEM_OF_UNDYING
+    meta:
+      ==: ItemMeta
+      meta-type: UNSPECIFIC
+      Unbreakable: true
+  '1':
+    ==: org.bukkit.inventory.ItemStack
+    v: 3218
+    type: ENCHANTED_GOLDEN_APPLE
+    meta:
+      ==: ItemMeta
+      meta-type: UNSPECIFIC
+      Unbreakable: true
+  '2':
+    ==: org.bukkit.inventory.ItemStack
+    v: 3218
+    type: TOTEM_OF_UNDYING
+    meta:
+      ==: ItemMeta
+      meta-type: UNSPECIFIC
+      Unbreakable: true
+  '3':
+    ==: org.bukkit.inventory.ItemStack
+    v: 3218
+    type: TOTEM_OF_UNDYING
+    meta:
+      ==: ItemMeta
+      meta-type: UNSPECIFIC
+      Unbreakable: true
+cost: 1000

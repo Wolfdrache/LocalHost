@@ -1,0 +1,214 @@
+'1':
+- items:
+    0:
+      ==: org.bukkit.inventory.ItemStack
+      v: 3218
+      type: STONE_SWORD
+    12:
+      ==: org.bukkit.inventory.ItemStack
+      v: 3218
+      type: IRON_SWORD
+
+'2':
+- items:
+    '3':
+      ==: org.bukkit.inventory.ItemStack
+      v: 3218
+      type: DIAMOND_SWORD
+- items:
+    '24':
+      ==: org.bukkit.inventory.ItemStack
+      v: 3218
+      type: IRON_BOOTS
+    '7':
+      ==: org.bukkit.inventory.ItemStack
+      v: 3218
+      type: LEATHER_LEGGINGS
+    '21':
+      ==: org.bukkit.inventory.ItemStack
+      v: 3218
+      type: IRON_SWORD
+    '10':
+      ==: org.bukkit.inventory.ItemStack
+      v: 3218
+      type: IRON_CHESTPLATE
+
+'3':
+- items:
+    '11':
+      ==: org.bukkit.inventory.ItemStack
+      v: 3218
+      type: IRON_INGOT
+      amount: 7
+    '12':
+      ==: org.bukkit.inventory.ItemStack
+      v: 3218
+      type: IRON_INGOT
+      amount: 7
+    '23':
+      ==: org.bukkit.inventory.ItemStack
+      v: 3218
+      type: IRON_INGOT
+      amount: 7
+    '13':
+      ==: org.bukkit.inventory.ItemStack
+      v: 3218
+      type: IRON_INGOT
+      amount: 7
+    '24':
+      ==: org.bukkit.inventory.ItemStack
+      v: 3218
+      type: IRON_INGOT
+      amount: 7
+    '14':
+      ==: org.bukkit.inventory.ItemStack
+      v: 3218
+      type: IRON_INGOT
+      amount: 7
+    '25':
+      ==: org.bukkit.inventory.ItemStack
+      v: 3218
+      type: IRON_INGOT
+      amount: 7
+    '26':
+      ==: org.bukkit.inventory.ItemStack
+      v: 3218
+      type: IRON_INGOT
+      amount: 7
+    '19':
+      ==: org.bukkit.inventory.ItemStack
+      v: 3218
+      type: DIAMOND
+      amount: 10
+    '1':
+      ==: org.bukkit.inventory.ItemStack
+      v: 3218
+      type: IRON_INGOT
+      amount: 7
+    '3':
+      ==: org.bukkit.inventory.ItemStack
+      v: 3218
+      type: ENCHANTED_GOLDEN_APPLE
+      amount: 21
+    '4':
+      ==: org.bukkit.inventory.ItemStack
+      v: 3218
+      type: DIAMOND
+      amount: 10
+    '5':
+      ==: org.bukkit.inventory.ItemStack
+      v: 3218
+      type: DIAMOND
+      amount: 10
+    '6':
+      ==: org.bukkit.inventory.ItemStack
+      v: 3218
+      type: DIAMOND
+      amount: 10
+    '7':
+      ==: org.bukkit.inventory.ItemStack
+      v: 3218
+      type: DIAMOND
+      amount: 10
+    '20':
+      ==: org.bukkit.inventory.ItemStack
+      v: 3218
+      type: ENCHANTED_GOLDEN_APPLE
+      amount: 21
+    '10':
+      ==: org.bukkit.inventory.ItemStack
+      v: 3218
+      type: DIAMOND
+      amount: 10
+- items:
+    '11':
+      ==: org.bukkit.inventory.ItemStack
+      v: 3218
+      type: CHORUS_FRUIT
+      amount: 3
+    '12':
+      ==: org.bukkit.inventory.ItemStack
+      v: 3218
+      type: CHORUS_FRUIT
+      amount: 3
+    '13':
+      ==: org.bukkit.inventory.ItemStack
+      v: 3218
+      type: CHORUS_FRUIT
+      amount: 3
+    '24':
+      ==: org.bukkit.inventory.ItemStack
+      v: 3218
+      type: TOTEM_OF_UNDYING
+    '14':
+      ==: org.bukkit.inventory.ItemStack
+      v: 3218
+      type: EXPERIENCE_BOTTLE
+      amount: 8
+    '15':
+      ==: org.bukkit.inventory.ItemStack
+      v: 3218
+      type: NETHERITE_CHESTPLATE
+    '26':
+      ==: org.bukkit.inventory.ItemStack
+      v: 3218
+      type: EXPERIENCE_BOTTLE
+      amount: 8
+    '18':
+      ==: org.bukkit.inventory.ItemStack
+      v: 3218
+      type: CHORUS_FRUIT
+      amount: 3
+    '19':
+      ==: org.bukkit.inventory.ItemStack
+      v: 3218
+      type: CHORUS_FRUIT
+      amount: 3
+    '0':
+      ==: org.bukkit.inventory.ItemStack
+      v: 3218
+      type: EXPERIENCE_BOTTLE
+      amount: 8
+    '1':
+      ==: org.bukkit.inventory.ItemStack
+      v: 3218
+      type: NETHERITE_SWORD
+    '4':
+      ==: org.bukkit.inventory.ItemStack
+      v: 3218
+      type: EXPERIENCE_BOTTLE
+      amount: 8
+    '5':
+      ==: org.bukkit.inventory.ItemStack
+      v: 3218
+      type: CHORUS_FRUIT
+      amount: 3
+    '6':
+      ==: org.bukkit.inventory.ItemStack
+      v: 3218
+      type: CHORUS_FRUIT
+      amount: 3
+    '7':
+      ==: org.bukkit.inventory.ItemStack
+      v: 3218
+      type: CHORUS_FRUIT
+      amount: 3
+    '8':
+      ==: org.bukkit.inventory.ItemStack
+      v: 3218
+      type: CHORUS_FRUIT
+      amount: 3
+    '9':
+      ==: org.bukkit.inventory.ItemStack
+      v: 3218
+      type: EXPERIENCE_BOTTLE
+      amount: 8
+    '10':
+      ==: org.bukkit.inventory.ItemStack
+      v: 3218
+      type: CHORUS_FRUIT
+      amount: 3
+    '21':
+      ==: org.bukkit.inventory.ItemStack
+      v: 3218
+      type: NETHERITE_AXE

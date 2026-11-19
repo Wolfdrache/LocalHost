@@ -1,0 +1,30 @@
+7eb8f369-6582-48a8-8412-d45c838843a1:
+  playerName: DrachenWolf
+  playedRounds: 35
+  winsHider: 3
+  winsSeeker: 10
+  roundsSeeker: 20
+  roundsHider: 15
+  roundsLost: 14
+  gainedPointsHider: 10841
+  gainedPointsSeeker: 101744
+  hiderFound: 3
+  timesFound: 8
+  seekersKilled: 2
+  madeCoins: 190
+  usedEvents: 0
+2e1b18f7-ac8f-444a-9567-42869d6c640a:
+  playerName: WolfDrache
+  playedRounds: 34
+  winsHider: 7
+  winsSeeker: 8
+  roundsSeeker: 14
+  roundsHider: 20
+  roundsLost: 6
+  gainedPointsHider: 1110778
+  gainedPointsSeeker: 11936
+  hiderFound: 8
+  timesFound: 3
+  seekersKilled: 3
+  madeCoins: 290
+  usedEvents: 14

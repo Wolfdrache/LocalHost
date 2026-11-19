@@ -1,0 +1,119 @@
+name: Hexe
+number: 1
+icon:
+  ==: org.bukkit.inventory.ItemStack
+  v: 3218
+  type: POTION
+armor:
+  helmet:
+    ==: org.bukkit.inventory.ItemStack
+    v: 3218
+    type: LEATHER_HELMET
+    meta:
+      ==: ItemMeta
+      meta-type: LEATHER_ARMOR
+      Unbreakable: true
+      color:
+        ==: Color
+        RED: 137
+        BLUE: 184
+        GREEN: 50
+  chestplate:
+    ==: org.bukkit.inventory.ItemStack
+    v: 3218
+    type: IRON_CHESTPLATE
+    meta:
+      ==: ItemMeta
+      meta-type: UNSPECIFIC
+      Unbreakable: true
+  leggings:
+    ==: org.bukkit.inventory.ItemStack
+    v: 3218
+    type: LEATHER_LEGGINGS
+    meta:
+      ==: ItemMeta
+      meta-type: LEATHER_ARMOR
+      Unbreakable: true
+      color:
+        ==: Color
+        RED: 137
+        BLUE: 184
+        GREEN: 50
+  boots:
+    ==: org.bukkit.inventory.ItemStack
+    v: 3218
+    type: LEATHER_BOOTS
+    meta:
+      ==: ItemMeta
+      meta-type: LEATHER_ARMOR
+      Unbreakable: true
+      color:
+        ==: Color
+        RED: 87
+        BLUE: 107
+        GREEN: 71
+items:
+  '0':
+    ==: org.bukkit.inventory.ItemStack
+    v: 3218
+    type: STONE_SWORD
+    meta:
+      ==: ItemMeta
+      meta-type: UNSPECIFIC
+      Unbreakable: true
+  '1':
+    ==: org.bukkit.inventory.ItemStack
+    v: 3218
+    type: PUMPKIN_PIE
+    amount: 5
+    meta:
+      ==: ItemMeta
+      meta-type: UNSPECIFIC
+      display-name: '{"color":"red","bold":"true","text":"Kein Hunger"}'
+      Unbreakable: true
+  '2':
+    ==: org.bukkit.inventory.ItemStack
+    v: 3218
+    type: SPLASH_POTION
+    meta:
+      ==: ItemMeta
+      meta-type: POTION
+      Unbreakable: true
+      potion-type: minecraft:healing
+  '3':
+    ==: org.bukkit.inventory.ItemStack
+    v: 3218
+    type: SPLASH_POTION
+    meta:
+      ==: ItemMeta
+      meta-type: POTION
+      Unbreakable: true
+      potion-type: minecraft:healing
+  '4':
+    ==: org.bukkit.inventory.ItemStack
+    v: 3218
+    type: POTION
+    meta:
+      ==: ItemMeta
+      meta-type: POTION
+      Unbreakable: true
+      potion-type: minecraft:strong_regeneration
+  '5':
+    ==: org.bukkit.inventory.ItemStack
+    v: 3218
+    type: SPLASH_POTION
+    meta:
+      ==: ItemMeta
+      meta-type: POTION
+      Unbreakable: true
+      potion-type: minecraft:strong_slowness
+  '6':
+    ==: org.bukkit.inventory.ItemStack
+    v: 3218
+    type: SPLASH_POTION
+    meta:
+      ==: ItemMeta
+      meta-type: POTION
+      Unbreakable: true
+      potion-type: minecraft:strong_poison
+cost: 500

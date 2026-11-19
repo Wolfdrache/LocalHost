@@ -1,0 +1,6 @@
+name: "Fabrik"
+builder: "4nd1x"
+worldName: "kitfabrik"
+
+spawn: -62.5 27 4.5
+radius: 3

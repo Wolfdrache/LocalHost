@@ -1,0 +1,41 @@
+name: Miner
+number: 1
+icon: DIAMOND_PICKAXE
+armor:
+  chestplate:
+    ==: org.bukkit.inventory.ItemStack
+    v: 3218
+    type: IRON_CHESTPLATE
+  leggings:
+    ==: org.bukkit.inventory.ItemStack
+    v: 3218
+    type: LEATHER_LEGGINGS
+  boots:
+    ==: org.bukkit.inventory.ItemStack
+    v: 3218
+    type: IRON_BOOTS
+items:
+  '0':
+    ==: org.bukkit.inventory.ItemStack
+    v: 3218
+    type: DIAMOND_PICKAXE
+  '1':
+    ==: org.bukkit.inventory.ItemStack
+    v: 3218
+    type: IRON_INGOT
+    amount: 16
+  '2':
+    ==: org.bukkit.inventory.ItemStack
+    v: 3218
+    type: TORCH
+    amount: 16
+  '3':
+    ==: org.bukkit.inventory.ItemStack
+    v: 3218
+    type: COBBLESTONE
+    amount: 32
+  '4':
+    ==: org.bukkit.inventory.ItemStack
+    v: 3218
+    type: GOLDEN_APPLE
+cost: 250

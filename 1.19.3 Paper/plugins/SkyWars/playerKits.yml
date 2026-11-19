@@ -1,0 +1,11 @@
+2e1b18f7-ac8f-444a-9567-42869d6c640a:
+  boughtKits:
+  - 2
+  - 1
+  - 3
+  selectedKit: 3
+  name: WolfDrache
+7eb8f369-6582-48a8-8412-d45c838843a1:
+  boughtKits: []
+  selectedKit: 1
+  name: DrachenWolf

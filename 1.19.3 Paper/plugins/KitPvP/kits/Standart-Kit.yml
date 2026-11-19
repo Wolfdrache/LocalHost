@@ -1,0 +1,37 @@
+name: Standart-Kit
+number: 0
+icon:
+  ==: org.bukkit.inventory.ItemStack
+  v: 3218
+  type: STONE_SWORD
+armor:
+  helmet:
+    ==: org.bukkit.inventory.ItemStack
+    v: 3218
+    type: LEATHER_HELMET
+  chestplate:
+    ==: org.bukkit.inventory.ItemStack
+    v: 3218
+    type: LEATHER_CHESTPLATE
+  leggings:
+    ==: org.bukkit.inventory.ItemStack
+    v: 3218
+    type: LEATHER_LEGGINGS
+  boots:
+    ==: org.bukkit.inventory.ItemStack
+    v: 3218
+    type: CHAINMAIL_BOOTS
+items:
+  '0':
+    ==: org.bukkit.inventory.ItemStack
+    v: 3218
+    type: STONE_SWORD
+  '40':
+    ==: org.bukkit.inventory.ItemStack
+    v: 3218
+    type: SHIELD
+  '1':
+    ==: org.bukkit.inventory.ItemStack
+    v: 3218
+    type: GOLDEN_APPLE
+cost: -1

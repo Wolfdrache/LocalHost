@@ -1,0 +1,152 @@
+time:
+  lobby: 30
+  ending: 15
+  respawn: 5
+  lastDamagerKill: 15
+  bedgone: 1500
+  vexes: 60
+  gapRegeneration: 15
+  witherAttackDelay: 1.0
+  witherMountCooldown: 1.0
+
+miningFatigue:
+  duration: 10
+  level: 2
+
+suddenDeath:
+  start: 1800
+  duration: 60
+  phantoms: 30
+  meteor: 90
+  meteorDuration: 30
+
+leaveLocation:
+  position: -32.5 75 271.5
+  world: world
+
+customNpc:
+  position: -30.5 75 271.5 45
+  world: world
+
+joinSigns:
+  - position: -32 75 271
+    world: world
+
+coins:
+  kill: 5
+  bed: 10
+  win: 20
+
+perks:
+  doubleJumpCooldown: 30
+  doubleJumpCount: 3
+  strengthDamage: 3.0
+  hasteLevel: 3
+  extraHealth: 4
+  extraResourceChance: 50
+  quickRespawn: 3
+
+
+explosionDamage:
+  tntprimed: 10
+  largefireball: 5
+  witherskull: 5
+
+breakBlocksRadius:
+  suddenDeathPhantom: 2
+  meteor: 5
+
+allowedMapDistance: 50
+allowedMapHeight: 50
+
+globalUpgradeTimes:
+  diamond:
+    1: 30
+    2: 60
+    3: 90
+  emerald:
+    1: 42
+    2: 78
+    3: 120
+    
+itemSpawnTimes:
+  iron_ingot:
+    1: 
+      time: 4
+      amount: 1
+    2: 
+      time: 3
+      amount: 1
+    3:
+      time: 2
+      amount: 1
+    4:
+      time: 1
+      amount: 1
+    5: 
+      time: 1
+      amount: 2
+  gold_ingot:
+    1: 
+      time: 10
+      amount: 1
+    2: 
+      time: 7
+      amount: 1
+    3:
+      time: 5
+      amount: 1
+    4:
+      time: 3
+      amount: 1
+    5: 
+      time: 2
+      amount: 1
+  diamond: 
+    1: 
+      time: 60
+      amount: 1
+    2: 
+      time: 50
+      amount: 1
+    3:
+      time: 40
+      amount: 1
+    4:
+      time: 30
+      amount: 1
+  emerald: 
+    1: 
+      time: 120
+      amount: 1
+    2: 
+      time: 100
+      amount: 1
+    3:
+      time: 80
+      amount: 1
+    4:
+      time: 60
+      amount: 1
+
+extraSpawner:
+  diamond:
+    1:
+      time: 30
+      amount: 1
+    2:
+      time: 25
+      amount: 1
+    3:
+      time: 20
+      amount: 1
+  emerald:
+    1:
+      time: 45
+      amount: 1
+    2:
+      time: 40
+      amount: 1
+    3:
+      time: 35
+      amount: 1

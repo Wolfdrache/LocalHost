@@ -1,0 +1,85 @@
+name: Engel
+number: 2
+icon:
+  ==: org.bukkit.inventory.ItemStack
+  v: 3218
+  type: ELYTRA
+armor:
+  helmet:
+    ==: org.bukkit.inventory.ItemStack
+    v: 3218
+    type: GOLDEN_HELMET
+    meta:
+      ==: ItemMeta
+      meta-type: UNSPECIFIC
+      Unbreakable: true
+  chestplate:
+    ==: org.bukkit.inventory.ItemStack
+    v: 3218
+    type: ELYTRA
+    meta:
+      ==: ItemMeta
+      meta-type: UNSPECIFIC
+      Unbreakable: true
+  leggings:
+    ==: org.bukkit.inventory.ItemStack
+    v: 3218
+    type: CHAINMAIL_LEGGINGS
+    meta:
+      ==: ItemMeta
+      meta-type: UNSPECIFIC
+      Unbreakable: true
+  boots:
+    ==: org.bukkit.inventory.ItemStack
+    v: 3218
+    type: GOLDEN_BOOTS
+    meta:
+      ==: ItemMeta
+      meta-type: UNSPECIFIC
+      Unbreakable: true
+items:
+  '0':
+    ==: org.bukkit.inventory.ItemStack
+    v: 3218
+    type: STONE_SWORD
+    meta:
+      ==: ItemMeta
+      meta-type: UNSPECIFIC
+      Unbreakable: true
+  '40':
+    ==: org.bukkit.inventory.ItemStack
+    v: 3218
+    type: FIREWORK_ROCKET
+    amount: 8
+    meta:
+      ==: ItemMeta
+      meta-type: FIREWORK
+      Unbreakable: true
+      power: 1
+  '1':
+    ==: org.bukkit.inventory.ItemStack
+    v: 3218
+    type: BOW
+    meta:
+      ==: ItemMeta
+      meta-type: UNSPECIFIC
+      Unbreakable: true
+  '2':
+    ==: org.bukkit.inventory.ItemStack
+    v: 3218
+    type: GOLDEN_APPLE
+    amount: 3
+    meta:
+      ==: ItemMeta
+      meta-type: UNSPECIFIC
+      Unbreakable: true
+  '3':
+    ==: org.bukkit.inventory.ItemStack
+    v: 3218
+    type: SPECTRAL_ARROW
+    amount: 32
+    meta:
+      ==: ItemMeta
+      meta-type: UNSPECIFIC
+      Unbreakable: true
+cost: 750

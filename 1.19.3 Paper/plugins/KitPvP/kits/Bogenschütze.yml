@@ -1,0 +1,117 @@
+name: Bogenschütze
+number: 5
+icon:
+  ==: org.bukkit.inventory.ItemStack
+  v: 3218
+  type: BOW
+armor:
+  chestplate:
+    ==: org.bukkit.inventory.ItemStack
+    v: 3218
+    type: LEATHER_CHESTPLATE
+    meta:
+      ==: ItemMeta
+      meta-type: LEATHER_ARMOR
+      Unbreakable: true
+items:
+  '0':
+    ==: org.bukkit.inventory.ItemStack
+    v: 3218
+    type: WOODEN_SHOVEL
+    meta:
+      ==: ItemMeta
+      meta-type: UNSPECIFIC
+      Unbreakable: true
+  '1':
+    ==: org.bukkit.inventory.ItemStack
+    v: 3218
+    type: BOW
+    meta:
+      ==: ItemMeta
+      meta-type: UNSPECIFIC
+      enchants:
+        ARROW_DAMAGE: 2
+      Unbreakable: true
+  '2':
+    ==: org.bukkit.inventory.ItemStack
+    v: 3218
+    type: GOLDEN_APPLE
+    amount: 2
+    meta:
+      ==: ItemMeta
+      meta-type: UNSPECIFIC
+      Unbreakable: true
+  '3':
+    ==: org.bukkit.inventory.ItemStack
+    v: 3218
+    type: SUSPICIOUS_STEW
+    meta:
+      ==: ItemMeta
+      meta-type: SUSPICIOUS_STEW
+      display-name: '{"text":"Regeneration"}'
+      Unbreakable: true
+      effects:
+      - ==: PotionEffect
+        effect: 10
+        duration: 160
+        amplifier: 0
+        ambient: true
+        has-particles: true
+        has-icon: true
+  '4':
+    ==: org.bukkit.inventory.ItemStack
+    v: 3218
+    type: SUSPICIOUS_STEW
+    meta:
+      ==: ItemMeta
+      meta-type: SUSPICIOUS_STEW
+      display-name: '{"text":"Regeneration"}'
+      Unbreakable: true
+      effects:
+      - ==: PotionEffect
+        effect: 10
+        duration: 160
+        amplifier: 0
+        ambient: true
+        has-particles: true
+        has-icon: true
+  '5':
+    ==: org.bukkit.inventory.ItemStack
+    v: 3218
+    type: TIPPED_ARROW
+    amount: 32
+    meta:
+      ==: ItemMeta
+      meta-type: POTION
+      Unbreakable: true
+      potion-type: minecraft:long_poison
+  '6':
+    ==: org.bukkit.inventory.ItemStack
+    v: 3218
+    type: TIPPED_ARROW
+    amount: 32
+    meta:
+      ==: ItemMeta
+      meta-type: POTION
+      Unbreakable: true
+      potion-type: minecraft:weakness
+  '7':
+    ==: org.bukkit.inventory.ItemStack
+    v: 3218
+    type: TIPPED_ARROW
+    amount: 32
+    meta:
+      ==: ItemMeta
+      meta-type: POTION
+      Unbreakable: true
+      potion-type: minecraft:strong_slowness
+  '8':
+    ==: org.bukkit.inventory.ItemStack
+    v: 3218
+    type: ARROW
+    amount: 32
+    meta:
+      ==: ItemMeta
+      meta-type: UNSPECIFIC
+      Unbreakable: true
+cost: 1000

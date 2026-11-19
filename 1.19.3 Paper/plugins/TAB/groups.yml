@@ -1,0 +1,8 @@
+per-world: {}
+_DEFAULT_:
+  tabprefix: '%vault-prefix%'
+  tagprefix: '%vault-prefix%'
+  tabsuffix: '%vault-suffix%'
+  tagsuffix: '%vault-suffix%'
+  #customtabname: '%essentialsnick%'
+  #customtagname: '%essentialsnick%'

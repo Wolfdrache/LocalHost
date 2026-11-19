@@ -1,0 +1,25 @@
+7eb8f369-6582-48a8-8412-d45c838843a1:
+  playerName: DrachenWolf
+  bought:
+    ggs:
+    - '&2&lGutes &a&lSpiel'
+    - '&a&lGood &2&lGame'
+    - '&2&lGG &5&leZ'
+    - '&a&lGG &6&lwp'
+    - '&e&lWell &6&lPlayed'
+    bgs: []
+  favorites:
+    ggs:
+    - '&a&lGG'
+    bgs: []
+  selected:
+    gg: §a§lGGdwads
+2e1b18f7-ac8f-444a-9567-42869d6c640a:
+  playerName: WolfDrache
+  bought:
+    ggs: []
+    bgs: []
+  favorites:
+    ggs:
+    - '&a&lGGtets'
+    bgs: []

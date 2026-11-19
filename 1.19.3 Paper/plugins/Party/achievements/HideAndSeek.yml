@@ -1,0 +1,20 @@
+7eb8f369-6582-48a8-8412-d45c838843a1:
+  progress:
+    SEEKERS_KILLED: 2
+    HidersFound: 3
+    RoundsPlayed: 35
+    POINTS: 125
+  completedIds:
+  - '1'
+  - '19'
+  - '3'
+2e1b18f7-ac8f-444a-9567-42869d6c640a:
+  progress:
+    SEEKERS_KILLED: 3
+    HidersFound: 8
+    RoundsPlayed: 34
+    POINTS: 315
+  completedIds:
+  - '1'
+  - '19'
+  - '3'

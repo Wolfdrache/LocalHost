@@ -1,0 +1,40 @@
+name: knight
+number: 2
+icon: IRON_SWORD
+armor:
+  helmet:
+    ==: org.bukkit.inventory.ItemStack
+    v: 3218
+    type: IRON_HELMET
+  chestplate:
+    ==: org.bukkit.inventory.ItemStack
+    v: 3218
+    type: IRON_CHESTPLATE
+  leggings:
+    ==: org.bukkit.inventory.ItemStack
+    v: 3218
+    type: IRON_LEGGINGS
+  boots:
+    ==: org.bukkit.inventory.ItemStack
+    v: 3218
+    type: IRON_BOOTS
+items:
+  '0':
+    ==: org.bukkit.inventory.ItemStack
+    v: 3218
+    type: OAK_PLANKS
+    amount: 64
+  '40':
+    ==: org.bukkit.inventory.ItemStack
+    v: 3218
+    type: SHIELD
+  '1':
+    ==: org.bukkit.inventory.ItemStack
+    v: 3218
+    type: IRON_SWORD
+  '2':
+    ==: org.bukkit.inventory.ItemStack
+    v: 3218
+    type: GOLDEN_APPLE
+    amount: 64
+cost: 500

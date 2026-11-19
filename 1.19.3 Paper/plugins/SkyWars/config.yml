@@ -1,0 +1,16 @@
+time:
+  lobby: 60
+  endRound: 30
+  lastDamagerKill: 10
+
+leaveLocation:
+  world: world
+  position: "-32.5 75 271.5"
+
+joinSigns:
+  - position: -25 76 275
+    world: world
+
+coins:
+  kill: 5
+  win: 15

@@ -1,0 +1,43 @@
+name: Tank
+number: 3
+icon: DIAMOND_CHESTPLATE
+armor:
+  chestplate:
+    ==: org.bukkit.inventory.ItemStack
+    v: 3218
+    type: NETHERITE_CHESTPLATE
+  leggings:
+    ==: org.bukkit.inventory.ItemStack
+    v: 3218
+    type: DIAMOND_LEGGINGS
+  boots:
+    ==: org.bukkit.inventory.ItemStack
+    v: 3218
+    type: NETHERITE_BOOTS
+items:
+  '0':
+    ==: org.bukkit.inventory.ItemStack
+    v: 3218
+    type: ENCHANTED_GOLDEN_APPLE
+    amount: 64
+  '8':
+    ==: org.bukkit.inventory.ItemStack
+    v: 3218
+    type: TOTEM_OF_UNDYING
+  '40':
+    ==: org.bukkit.inventory.ItemStack
+    v: 3218
+    type: TOTEM_OF_UNDYING
+  '1':
+    ==: org.bukkit.inventory.ItemStack
+    v: 3218
+    type: WOODEN_SWORD
+  '6':
+    ==: org.bukkit.inventory.ItemStack
+    v: 3218
+    type: TOTEM_OF_UNDYING
+  '7':
+    ==: org.bukkit.inventory.ItemStack
+    v: 3218
+    type: TOTEM_OF_UNDYING
+cost: 100

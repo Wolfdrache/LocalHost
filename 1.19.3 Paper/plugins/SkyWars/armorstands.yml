@@ -1,0 +1,58 @@
+rank:
+  1: 
+    location:
+      world: world
+      position: "-26.5 78 279.5 180 0"
+    headPose: "0 0 0"
+    bodyPose: "0 0 0"
+    leftArmPose: "0 0 0"
+    rightArmPose: "0 0 0"
+    leftLegPose: "0 0 0"
+    rightLegPose: "0 0 0"
+    small: false
+    equipment:
+      helmet: ""
+      chestplate: ""
+      leggings: ""
+      boots: ""
+      itemInMainHand: 
+        ==: org.bukkit.inventory.ItemStack
+        type: DIAMOND_PICKAXE
+        amount: 1
+      itemInOffHand: ""
+  2: 
+    location:
+      world: world
+      position: "-25.5 77.5 279.5 180 0"
+    headPose: "0 0 0"
+    bodyPose: "0 0 0"
+    leftArmPose: "0 0 0"
+    rightArmPose: "0 0 0"
+    leftLegPose: "0 0 0"
+    rightLegPose: "0 0 0"
+    small: false
+    equipment:
+      helmet: ""
+      chestplate: ""
+      leggings: ""
+      boots: ""
+      itemInMainHand: ""
+      itemInOffHand: ""
+  3: 
+    location:
+      world: world
+      position: "-27.5 77 279.5 180 0"
+    headPose: "0 0 0"
+    bodyPose: "0 0 0"
+    leftArmPose: "0 0 0"
+    rightArmPose: "0 0 0"
+    leftLegPose: "0 0 0"
+    rightLegPose: "0 0 0"
+    small: true
+    equipment:
+      helmet: ""
+      chestplate: ""
+      leggings: ""
+      boots: ""
+      itemInMainHand: ""
+      itemInOffHand: ""

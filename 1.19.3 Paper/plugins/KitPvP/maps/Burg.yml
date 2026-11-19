@@ -1,0 +1,6 @@
+name: "Burg"
+builder: "Wolfdrache"
+worldName: "Burg"
+
+spawn: 25 18 -26 180
+radius: 3
