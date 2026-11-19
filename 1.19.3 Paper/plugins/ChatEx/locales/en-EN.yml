@@ -11,6 +11,8 @@ Messages:
       Success: '&aConfig was reloaded.'
     Clear:
       Success: '&aThe chat has been cleared by '
+    Help:
+      Line: '&a/%cmd %subcommand - %description'
   Chat:
     AdDetected: '&4[ERROR] &7Advertising is not allowed! &c(%perm)'
     BlockedWord: '&4[ERROR] &7You tried to write a word that is blocked!'
@@ -30,3 +32,5 @@ Messages:
     Quit: '%prefix%displayname%suffix &eleft the game!'
   UpdateFound: '&a[ChatEx]&7 A new update has been found on SpigotMC. Current version:
     %oldversion New version: %newversion. Click this message to download it!'
+  Info: '&aChatEx plugin by %authors (%version)'
+  UpdateFoundHover: '&aClick to download'
