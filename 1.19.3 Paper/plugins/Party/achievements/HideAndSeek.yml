@@ -2,8 +2,8 @@
   progress:
     SEEKERS_KILLED: 2
     HidersFound: 3
-    RoundsPlayed: 35
-    POINTS: 125
+    RoundsPlayed: 36
+    POINTS: 140
   completedIds:
   - '1'
   - '19'
@@ -12,8 +12,8 @@
   progress:
     SEEKERS_KILLED: 3
     HidersFound: 8
-    RoundsPlayed: 34
-    POINTS: 315
+    RoundsPlayed: 35
+    POINTS: 310
   completedIds:
   - '1'
   - '19'

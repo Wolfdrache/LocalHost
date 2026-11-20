@@ -42,12 +42,12 @@ teleporterItems:
     lore: 
       - "&8(&cComming Soon&8)"
     developer: "&9Dev &7| WolfDrache"
-    teleport: "-27.5 76 270.5 90 0"
+    teleport: "-32.5 75 271.5"
   20: 
     material: "TRIDENT"
     name: "&3Sailors&cMurder"
     developer: "&9Dev &7| WolfDrache"
-    teleport: "-27.5 76 270.5 90 0"
+    teleport: "-52.5 68 274.5 90"
   22: 
     material: "NETHER_STAR"
     name: "&eZurück zum Spawn"

@@ -1,10 +1,10 @@
 7eb8f369-6582-48a8-8412-d45c838843a1:
   progress:
-    WINN: 51
-    POINTS: -1495
+    WINN: 52
+    POINTS: -1465
     BED: 3
     KILL: 10
-    RoundsPlayed: 159
+    RoundsPlayed: 160
   completedIds:
   - '1'
   - '18'
@@ -16,10 +16,10 @@
 2e1b18f7-ac8f-444a-9567-42869d6c640a:
   progress:
     WINN: 61
-    POINTS: 2630
+    POINTS: 2615
     BED: 34
     KILL: 102
-    RoundsPlayed: 95
+    RoundsPlayed: 96
   completedIds:
   - '1'
   - '18'

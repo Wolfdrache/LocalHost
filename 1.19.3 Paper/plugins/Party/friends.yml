@@ -2,8 +2,8 @@
   name: WolfDrache
   unlimitedPermission: true
   friends:
-  - timestamp: 09.11.2026 15:13
-    uuid: 7eb8f369-6582-48a8-8412-d45c838843a1
+  - uuid: 7eb8f369-6582-48a8-8412-d45c838843a1
+    timestamp: 20.11.2026 13:19
   requests: []
   sent: []
   newFriendRequests: []
@@ -11,7 +11,7 @@
   name: DrachenWolf
   unlimitedPermission: false
   friends:
-  - timestamp: 09.11.2026 15:13
+  - timestamp: 20.11.2026 13:19
     uuid: 2e1b18f7-ac8f-444a-9567-42869d6c640a
   requests: []
   sent: []
