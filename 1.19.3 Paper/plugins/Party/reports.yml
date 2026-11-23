@@ -9,3 +9,13 @@ reports:
     operator: 2e1b18f7-ac8f-444a-9567-42869d6c640a
     handledTime: 06.11.2026 22:40:56
     conclusion: Bann
+  '2':
+    reported: d60142c5-989c-4f8a-8e1f-be5a87a44cdf
+    reporter: 2e1b18f7-ac8f-444a-9567-42869d6c640a
+    category: kitpvp
+    reason: teaming
+    message: teamt mit xy
+    time: 23.11.2026 15:49:26
+    operator: 7eb8f369-6582-48a8-8412-d45c838843a1
+    handledTime: 23.11.2026 15:52:36
+    conclusion: Bann
