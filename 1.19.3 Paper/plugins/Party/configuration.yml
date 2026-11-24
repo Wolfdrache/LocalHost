@@ -2,7 +2,11 @@
   msgMode: ALL
   partyInviteMode: ALL
   friendRequestMode: ALL
+  name: WolfDrache
 7eb8f369-6582-48a8-8412-d45c838843a1:
   msgMode: NONE
   partyInviteMode: ALL
   friendRequestMode: ALL
+  name: DrachenWolf
+  coins:
+    spent: 6650
