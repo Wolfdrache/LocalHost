@@ -2,13 +2,14 @@
   progress:
     LONGEST_KILL_STREAK: 2
     KILL: 4
-    POINTS: 25
+    POINTS: 20
   completedIds:
   - '3'
 2e1b18f7-ac8f-444a-9567-42869d6c640a:
   progress:
     LONGEST_KILL_STREAK: 1
-    KILL: 4
-    POINTS: 15
+    KILL: 5
+    POINTS: 25
+    ProjectileHits: 7
   completedIds:
   - '3'

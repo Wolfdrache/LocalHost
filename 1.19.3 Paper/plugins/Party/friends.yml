@@ -2,8 +2,8 @@
   name: WolfDrache
   unlimitedPermission: true
   friends:
-  - uuid: 7eb8f369-6582-48a8-8412-d45c838843a1
-    timestamp: 20.11.2026 13:19
+  - timestamp: 20.11.2026 13:19
+    uuid: 7eb8f369-6582-48a8-8412-d45c838843a1
   requests: []
   sent: []
   newFriendRequests: []

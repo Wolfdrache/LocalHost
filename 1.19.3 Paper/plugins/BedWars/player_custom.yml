@@ -82,6 +82,9 @@
   - ZOMBIE
   - ANDY
   - IRON_DOOR
+  - STRIDER
+  - BLAZE
+  - DINO
   selectedWood:
   - OAK_PLANKS
   - WARPED_PLANKS

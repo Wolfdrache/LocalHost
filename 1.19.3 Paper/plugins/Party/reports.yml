@@ -19,3 +19,13 @@ reports:
     operator: 7eb8f369-6582-48a8-8412-d45c838843a1
     handledTime: 23.11.2026 15:52:36
     conclusion: Bann
+  '3':
+    reported: 7eb8f369-6582-48a8-8412-d45c838843a1
+    reporter: 7eb8f369-6582-48a8-8412-d45c838843a1
+    category: bedwars
+    reason: custom
+    message: test
+    time: 26.11.2026 12:56:40
+    operator: 7eb8f369-6582-48a8-8412-d45c838843a1
+    handledTime: 26.11.2026 12:56:59
+    conclusion: Inkorrekt
