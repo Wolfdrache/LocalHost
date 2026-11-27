@@ -77,7 +77,9 @@ teleporterItems:
   40:
     material: "PAINTING"
     name: "&aServermuseum"
-    lore: 
+    lore:       
+      - "&8(&cComming Soon&8)"
+      - ""
       - "&7Bringt dich zu unseren glorreichen Tagen"
       - "&7Unsere Geschichte: Von der Idee bis zur Entstehung"
     teleport: "-27.5 76 270.5 90 0"

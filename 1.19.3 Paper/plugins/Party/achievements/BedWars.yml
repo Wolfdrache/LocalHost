@@ -1,10 +1,10 @@
 7eb8f369-6582-48a8-8412-d45c838843a1:
   progress:
-    WINN: 52
-    POINTS: -1585
+    WINN: 53
+    POINTS: -1600
     BED: 3
     KILL: 10
-    RoundsPlayed: 165
+    RoundsPlayed: 169
     COLLECTED_IRON: 28
     COLLECTED_GOLD: 10
     SUDDEN_DEATH: 1
@@ -19,15 +19,16 @@
   - '24'
 2e1b18f7-ac8f-444a-9567-42869d6c640a:
   progress:
-    WINN: 66
-    POINTS: 2840
+    WINN: 69
+    POINTS: 2915
     BED: 36
     KILL: 105
-    RoundsPlayed: 101
-    COLLECTED_IRON: 172
-    COLLECTED_GOLD: 66
+    RoundsPlayed: 105
+    COLLECTED_IRON: 195
+    COLLECTED_GOLD: 75
     HAY_FALL: 2
     SUDDEN_DEATH: 1
+    COLLECTED_DIAMONDS: 1
   completedIds:
   - '1'
   - '18'

@@ -5,10 +5,10 @@
   bedsDestroyed: 36
   bedsLost: 35
   roundsPlayed: 64
-  wins: 66
-  losses: 35
+  wins: 69
+  losses: 36
   killsWithMobs: 3
-  coins: 2455
+  coins: 2515
 7eb8f369-6582-48a8-8412-d45c838843a1:
   name: DrachenWolf
   kills: 5
@@ -16,10 +16,10 @@
   bedsDestroyed: 3
   bedsLost: 53
   roundsPlayed: 160
-  wins: 52
-  losses: 113
+  wins: 53
+  losses: 116
   killsWithMobs: 5
-  coins: 515
+  coins: 535
 d60142c5-989c-4f8a-8e1f-be5a87a44cdf:
   name: 4nd1x
   kills: 60
