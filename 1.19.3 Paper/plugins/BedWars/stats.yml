@@ -6,7 +6,7 @@
   bedsLost: 35
   roundsPlayed: 64
   wins: 69
-  losses: 36
+  losses: 37
   killsWithMobs: 3
   coins: 2515
 7eb8f369-6582-48a8-8412-d45c838843a1:
@@ -16,10 +16,10 @@
   bedsDestroyed: 3
   bedsLost: 53
   roundsPlayed: 160
-  wins: 53
+  wins: 54
   losses: 116
   killsWithMobs: 5
-  coins: 535
+  coins: 555
 d60142c5-989c-4f8a-8e1f-be5a87a44cdf:
   name: 4nd1x
   kills: 60

@@ -1,13 +1,13 @@
-[15:50:04] [ServerMain/INFO]: Building unoptimized datafixer
-[15:50:05] [ServerMain/INFO]: Environment: authHost='https://authserver.mojang.com', accountsHost='https://api.mojang.com', sessionHost='https://sessionserver.mojang.com', servicesHost='https://api.minecraftservices.com', name='PROD'
-[15:50:07] [ServerMain/INFO]: Loaded 7 recipes
-[15:50:08] [Server thread/INFO]: Starting minecraft server version 1.19.3
-[15:50:08] [Server thread/INFO]: Loading properties
-[15:50:08] [Server thread/INFO]: This server is running Paper version git-Paper-448 (MC: 1.19.3) (Implementing API version 1.19.3-R0.1-SNAPSHOT) (Git: 155aa36)
-[15:50:08] [Server thread/INFO]: Server Ping Player Sample Count: 12
-[15:50:08] [Server thread/INFO]: Using 4 threads for Netty based IO
-[15:50:08] [Server thread/INFO]: [ChunkTaskScheduler] Chunk system is using 1 I/O threads, 4 worker threads, and gen parallelism of 4 threads
-[15:50:08] [Server console handler/ERROR]: [TerminalConsole] Failed to read console input
+[14:42:24] [ServerMain/INFO]: Building unoptimized datafixer
+[14:42:25] [ServerMain/INFO]: Environment: authHost='https://authserver.mojang.com', accountsHost='https://api.mojang.com', sessionHost='https://sessionserver.mojang.com', servicesHost='https://api.minecraftservices.com', name='PROD'
+[14:42:27] [ServerMain/INFO]: Loaded 7 recipes
+[14:42:28] [Server thread/INFO]: Starting minecraft server version 1.19.3
+[14:42:28] [Server thread/INFO]: Loading properties
+[14:42:28] [Server thread/INFO]: This server is running Paper version git-Paper-448 (MC: 1.19.3) (Implementing API version 1.19.3-R0.1-SNAPSHOT) (Git: 155aa36)
+[14:42:28] [Server thread/INFO]: Server Ping Player Sample Count: 12
+[14:42:28] [Server thread/INFO]: Using 4 threads for Netty based IO
+[14:42:28] [Server thread/INFO]: [ChunkTaskScheduler] Chunk system is using 1 I/O threads, 4 worker threads, and gen parallelism of 4 threads
+[14:42:29] [Server console handler/ERROR]: [TerminalConsole] Failed to read console input
 java.io.IOException: The handle is invalid
 	at java.io.FileInputStream.readBytes(Native Method) ~[?:?]
 	at java.io.FileInputStream.read(FileInputStream.java:287) ~[?:?]
@@ -42,144 +42,144 @@ java.io.IOException: The handle is invalid
 		at net.minecrell.terminalconsole.SimpleTerminalConsole.readCommands(SimpleTerminalConsole.java:183) ~[terminalconsoleappender-1.3.0.jar:?]
 		at net.minecrell.terminalconsole.SimpleTerminalConsole.start(SimpleTerminalConsole.java:143) ~[terminalconsoleappender-1.3.0.jar:?]
 		at net.minecraft.server.dedicated.DedicatedServer$1.run(DedicatedServer.java:102) ~[paper-1.19.3.jar:git-Paper-448]
-[15:50:08] [Server thread/INFO]: Default game type: SURVIVAL
-[15:50:08] [Server thread/INFO]: Generating keypair
-[15:50:08] [Server thread/INFO]: Starting Minecraft server on *:25565
-[15:50:08] [Server thread/INFO]: Using default channel type
-[15:50:08] [Server thread/INFO]: Paper: Using Java compression from Velocity.
-[15:50:08] [Server thread/INFO]: Paper: Using Java cipher from Velocity.
-[15:50:09] [Server thread/WARN]: [org.bukkit.craftbukkit.v1_19_R2.legacy.CraftLegacy] Initializing Legacy Material Support. Unless you have legacy plugins and/or data this is a bug!
-[15:50:13] [Server thread/WARN]: Legacy plugin CustomHeads v3.0.7 does not specify an api-version.
-[15:50:13] [Server thread/INFO]: [ProtocolLib] Loading server plugin ProtocolLib v5.4.0
-[15:50:13] [Server thread/INFO]: [LuckPerms] Loading server plugin LuckPerms v5.5.91
-[15:50:13] [Server thread/INFO]: [LuckPerms] Loading configuration...
-[15:50:13] [Server thread/INFO]: [packetevents] Loading server plugin packetevents v2.14.0
-[15:50:14] [Server thread/INFO]: [packetevents] Loading packetevents...
-[15:50:15] [Server thread/INFO]: [packetevents] Loading block mappings for V_26_3/23...
-[15:50:16] [Server thread/INFO]: [packetevents] Finished loading block mappings for V_26_3/23 in 329.761ms
-[15:50:16] [Server thread/INFO]: [packetevents] Loaded packetevents v2.14.0
-[15:50:16] [Server thread/INFO]: [Party] Loading server plugin Party v1.0.0
-[15:50:16] [Server thread/INFO]: [Vault] Loading server plugin Vault v1.7.3-b131
-[15:50:16] [Server thread/INFO]: [LibsDisguises] Loading server plugin LibsDisguises v11.0.13
-[15:50:16] [Server thread/INFO]: [MurderKnifes] Loading server plugin MurderKnifes v1.0.0
-[15:50:16] [Server thread/INFO]: [XConomy] Loading server plugin XConomy v2.26.3
-[15:50:16] [Server thread/INFO]: [TAB] Loading server plugin TAB v4.0.7
-[15:50:16] [Server thread/INFO]: [SkyWars] Loading server plugin SkyWars v1.0.0
-[15:50:16] [Server thread/INFO]: [SalorMurder] Loading server plugin SalorMurder v1.0.0
-[15:50:16] [Server thread/INFO]: [ParrotRemover] Loading server plugin ParrotRemover v1.0.0
-[15:50:16] [Server thread/INFO]: [LobbySecret] Loading server plugin LobbySecret v1.0.0
-[15:50:16] [Server thread/INFO]: [KitPvP] Loading server plugin KitPvP v1.0.0
-[15:50:16] [Server thread/INFO]: [HideAndSeek] Loading server plugin HideAndSeek v1.0
-[15:50:16] [Server thread/INFO]: [CustomHeads] Loading server plugin CustomHeads v3.0.7
-[15:50:16] [Server thread/INFO]: [CustomGgBg] Loading server plugin CustomGgBg v1.0-SNAPSHOT
-[15:50:16] [Server thread/INFO]: [ChatEx] Loading server plugin ChatEx v3.3.0
-[15:50:16] [Server thread/INFO]: [BedWars] Loading server plugin BedWars v1.0.0
-[15:50:16] [Server thread/INFO]: [ArmorStandEditor] Loading server plugin ArmorStandEditor v1.16-24
-[15:50:16] [Server thread/INFO]: [AdvancedBan] Loading server plugin AdvancedBan v2.3.0
-[15:50:16] [Server thread/INFO]: Server permissions file permissions.yml is empty, ignoring it
-[15:50:16] [Server thread/INFO]: [ProtocolLib] Enabling ProtocolLib v5.4.0
-[15:50:16] [Server thread/INFO]: [LuckPerms] Enabling LuckPerms v5.5.91
-[15:50:17] [Server thread/INFO]:         __    
-[15:50:17] [Server thread/INFO]:   |    |__)   LuckPerms v5.5.91
-[15:50:17] [Server thread/INFO]:   |___ |      Running on Bukkit - Paper
-[15:50:17] [Server thread/INFO]: 
-[15:50:17] [Server thread/INFO]: [LuckPerms] Loading storage provider... [H2]
-[15:50:17] [Server thread/INFO]: [LuckPerms] Loading internal permission managers...
-[15:50:17] [Server thread/INFO]: [LuckPerms] Performing initial data load...
-[15:50:18] [Server thread/INFO]: [LuckPerms] Successfully enabled. (took 1364ms)
-[15:50:18] [Server thread/INFO]: [Vault] Enabling Vault v1.7.3-b131
-[15:50:18] [Server thread/INFO]: [Vault] [Permission] SuperPermissions loaded as backup permission system.
-[15:50:18] [Server thread/INFO]: [Vault] Enabled Version 1.7.3-b131
-[15:50:18] [Server thread/INFO]: [LuckPerms] Registered Vault permission & chat hook.
-[15:50:18] [Server thread/INFO]: [XConomy] Enabling XConomy v2.26.3
-[15:50:18] [Server thread/INFO]: [XConomy] UUID-Mode: Default
-[15:50:18] [Server thread/INFO]: [XConomy] Language: ENGLISH
-[15:50:18] [Server thread/INFO]: [XConomy] Saving method - SQLite
-[15:50:18] [Server thread/INFO]: [XConomy] SQLite successfully connected
-[15:50:18] [Server thread/INFO]: [XConomy] XConomy successfully enabled
-[15:50:18] [Server thread/INFO]: [XConomy] ===== YiC =====
-[15:50:18] [Server thread/INFO]: Preparing level "world"
-[15:50:19] [Server thread/INFO]: Preparing start region for dimension minecraft:overworld
-[15:50:19] [Server thread/INFO]: Time elapsed: 271 ms
-[15:50:19] [Server thread/INFO]: Preparing start region for dimension minecraft:the_nether
-[15:50:19] [Server thread/INFO]: Time elapsed: 23 ms
-[15:50:19] [Server thread/INFO]: Preparing start region for dimension minecraft:the_end
-[15:50:19] [Server thread/INFO]: Time elapsed: 19 ms
-[15:50:19] [Server thread/INFO]: [packetevents] Enabling packetevents v2.14.0
-[15:50:19] [packetevents-update-check-thread/INFO]: [packetevents] Checking for updates, please wait...
-[15:50:19] [Server thread/INFO]: [Party] Enabling Party v1.0.0
-[15:50:20] [Server thread/INFO]: [Party] Party has been enabled!
-[15:50:20] [Server thread/INFO]: [LibsDisguises] Enabling LibsDisguises v11.0.13
-[15:50:20] [Server thread/INFO]: [LibsDisguises] File Name: LibsDisguises-11.0.13-Free.jar
-[15:50:20] [Server thread/INFO]: [LibsDisguises] Discovered nms version (LD: v1_19_R2) (MC: 1.19.3)
-[15:50:20] [Server thread/INFO]: [LibsDisguises] Jenkins Build: #1695
-[15:50:20] [Server thread/INFO]: [LibsDisguises] Build Date: 07/11/2025 07:53
-[15:50:20] [Server thread/INFO]: [LibsDisguises] Build Hash: e48e4d4b~1
-[15:50:20] [Server thread/WARN]: [LibsDisguises] You are running an older minor version of Minecraft, you are currently using 1.19.3, consider updating to 1.19.4
-[15:50:20] [Server thread/WARN]: [LibsDisguises] Your version of Minecraft will not be supported in the future.
-[15:50:20] [Server thread/INFO]: [LibsDisguises] If you own the plugin, place the premium jar downloaded from https://www.spigotmc.org/resources/libs-disguises.32453/ in plugins/LibsDisguises/
-[15:50:20] [Server thread/INFO]: [LibsDisguises] You are running the free version, commands limited to non-players and operators. (Console, Command Blocks, Admins)
-[15:50:20] [Server thread/INFO]: [LibsDisguises] Config 'TallSelfDisguises' is set to 'SCALED', LD will hide oversized disguises from self disguise. https://www.spigotmc.org/wiki/lib-s-disguises-faq/#tall-disguises-self-disguises
-[15:50:20] [packetevents-update-check-thread/INFO]: [packetevents] You are running the latest release: 2.14.0
-[15:50:20] [Server thread/INFO]: [packetevents] Loading block mappings for V_1_19_3/10...
-[15:50:21] [Server thread/INFO]: [packetevents] Finished loading block mappings for V_1_19_3/10 in 284.9181ms
-[15:50:22] [Server thread/INFO]: [LibsDisguises] Config is up to date!
-[15:50:22] [Server thread/INFO]: [MurderKnifes] Enabling MurderKnifes v1.0.0
-[15:50:22] [Server thread/INFO]: [MurderKnifes] MurderKnifes has been enabled!
-[15:50:22] [Server thread/INFO]: [TAB] Enabling TAB v4.0.7
-[15:50:22] [Server thread/INFO]: [TAB] Enabled in 200ms
-[15:50:22] [Server thread/INFO]: [SkyWars] Enabling SkyWars v1.0.0
-[15:50:23] [Server thread/WARN]: [SkyWars] Invalid material for chestplate: null
-[15:50:23] [Server thread/WARN]: [SkyWars] Invalid material for leggings: null
-[15:50:23] [Server thread/WARN]: [SkyWars] Invalid material for boots: null
-[15:50:23] [Server thread/WARN]: [SkyWars] Invalid material for itemInMainHand: null
-[15:50:23] [Server thread/WARN]: [SkyWars] Invalid material for itemInOffHand: null
-[15:50:23] [Server thread/WARN]: [SkyWars] Invalid material for chestplate: null
-[15:50:23] [Server thread/WARN]: [SkyWars] Invalid material for leggings: null
-[15:50:23] [Server thread/WARN]: [SkyWars] Invalid material for boots: null
-[15:50:23] [Server thread/WARN]: [SkyWars] Invalid material for itemInMainHand: null
-[15:50:23] [Server thread/WARN]: [SkyWars] Invalid material for itemInOffHand: null
-[15:50:23] [Server thread/WARN]: [SkyWars] Invalid material for chestplate: null
-[15:50:23] [Server thread/WARN]: [SkyWars] Invalid material for leggings: null
-[15:50:23] [Server thread/WARN]: [SkyWars] Invalid material for boots: null
-[15:50:23] [Server thread/WARN]: [SkyWars] Invalid material for itemInMainHand: null
-[15:50:23] [Server thread/WARN]: [SkyWars] Invalid material for itemInOffHand: null
-[15:50:23] [Server thread/INFO]: [SkyWars] SkyWars has been enabled!
-[15:50:23] [Server thread/INFO]: [SalorMurder] Enabling SalorMurder v1.0.0
-[15:50:23] [Server thread/INFO]: Preparing start region for dimension minecraft:watermurder
-[15:50:23] [Server thread/INFO]: Time elapsed: 267 ms
-[15:50:23] [Server thread/INFO]: [SalorMurder] SalorMurder has been enabled!
-[15:50:23] [Server thread/INFO]: [ParrotRemover] Enabling ParrotRemover v1.0.0
-[15:50:23] [Server thread/INFO]: [ParrotRemover] ParrotRemover has been enabled!
-[15:50:23] [Server thread/INFO]: [LobbySecret] Enabling LobbySecret v1.0.0
-[15:50:24] [Server thread/INFO]: [LobbySecret] LobbySecret has been enabled!
-[15:50:24] [Server thread/INFO]: [KitPvP] Enabling KitPvP v1.0.0
-[15:50:24] [Server thread/WARN]: [KitPvP] Could not save stats.yml to plugins\KitPvP\stats.yml because stats.yml already exists.
-[15:50:24] [Server thread/INFO]: [KitPvP] KitPvP has been enabled!
-[15:50:24] [Server thread/INFO]: [HideAndSeek] Enabling HideAndSeek v1.0
-[15:50:24] [Server thread/INFO]: [HideAndSeek] HideAndSeek has been enabled!
-[15:50:24] [Server thread/INFO]: [CustomHeads] Enabling CustomHeads v3.0.7*
-[15:50:24] [Server thread/INFO]: [CustomHeads] Using LATEST as Version Handler
-[15:50:24] [Server thread/INFO]: [CustomHeads] Warning : Hrm. Seems like CustomHeads wasn't tested on this Minecraft Version (v1_19_R2) yet...
-[15:50:24] [Server thread/INFO]: [CustomHeads] Warning : Feel free to join my Discord to know when it gets updated
-[15:50:24] [Server thread/INFO]: [CustomGgBg] Enabling CustomGgBg v1.0-SNAPSHOT
-[15:50:24] [Server thread/WARN]: [CustomGgBg] Could not save ggOptions.yml to plugins\CustomGgBg\ggOptions.yml because ggOptions.yml already exists.
-[15:50:24] [Server thread/WARN]: [CustomGgBg] Could not save specialOptions.yml to plugins\CustomGgBg\specialOptions.yml because specialOptions.yml already exists.
-[15:50:24] [Server thread/WARN]: [CustomGgBg] Could not save boughtOptions.yml to plugins\CustomGgBg\boughtOptions.yml because boughtOptions.yml already exists.
-[15:50:24] [Server thread/INFO]: [CustomGgBg] CustomGgBg has been enabled!
-[15:50:24] [Server thread/INFO]: [ChatEx] Enabling ChatEx v3.3.0
-[15:50:24] [Server thread/INFO]: [ChatEx] Successfully hooked into: LuckPerms
-[15:50:24] [Server thread/INFO]: [ChatEx] Loading RGB ColorCodes!
-[15:50:24] [Server thread/INFO]: [ChatEx] Thanks for using bstats, it was enabled!
-[15:50:24] [Server thread/INFO]: [ChatEx] Is now enabled!
-[15:50:24] [Server thread/INFO]: [BedWars] Enabling BedWars v1.0.0
-[15:50:25] [Server thread/INFO]: [BedWars] BedWars has been enabled!
-[15:50:25] [Server thread/INFO]: [ArmorStandEditor] Enabling ArmorStandEditor v1.16-24
-[15:50:25] [Server thread/INFO]: [AdvancedBan] Enabling AdvancedBan v2.3.0
-[15:50:25] [Server thread/INFO]: [me.leoko.advancedban.shaded.com.zaxxer.hikari.HikariDataSource] HikariPool-1 - Starting...
-[15:50:25] [Server thread/INFO]: [me.leoko.advancedban.shaded.com.zaxxer.hikari.pool.PoolBase] HikariPool-1 - Driver does not support get/set network timeout for connections. (feature not supported)
-[15:50:25] [Server thread/INFO]: [me.leoko.advancedban.shaded.com.zaxxer.hikari.HikariDataSource] HikariPool-1 - Start completed.
-[15:50:25] [Server thread/INFO]: 
+[14:42:29] [Server thread/INFO]: Default game type: SURVIVAL
+[14:42:29] [Server thread/INFO]: Generating keypair
+[14:42:29] [Server thread/INFO]: Starting Minecraft server on *:25565
+[14:42:29] [Server thread/INFO]: Using default channel type
+[14:42:29] [Server thread/INFO]: Paper: Using Java compression from Velocity.
+[14:42:29] [Server thread/INFO]: Paper: Using Java cipher from Velocity.
+[14:42:30] [Server thread/WARN]: [org.bukkit.craftbukkit.v1_19_R2.legacy.CraftLegacy] Initializing Legacy Material Support. Unless you have legacy plugins and/or data this is a bug!
+[14:42:33] [Server thread/WARN]: Legacy plugin CustomHeads v3.0.7 does not specify an api-version.
+[14:42:33] [Server thread/INFO]: [ProtocolLib] Loading server plugin ProtocolLib v5.4.0
+[14:42:33] [Server thread/INFO]: [LuckPerms] Loading server plugin LuckPerms v5.5.91
+[14:42:34] [Server thread/INFO]: [LuckPerms] Loading configuration...
+[14:42:34] [Server thread/INFO]: [packetevents] Loading server plugin packetevents v2.14.0
+[14:42:34] [Server thread/INFO]: [packetevents] Loading packetevents...
+[14:42:36] [Server thread/INFO]: [packetevents] Loading block mappings for V_26_3/23...
+[14:42:36] [Server thread/INFO]: [packetevents] Finished loading block mappings for V_26_3/23 in 348.9674ms
+[14:42:37] [Server thread/INFO]: [packetevents] Loaded packetevents v2.14.0
+[14:42:37] [Server thread/INFO]: [Party] Loading server plugin Party v1.0.0
+[14:42:37] [Server thread/INFO]: [Vault] Loading server plugin Vault v1.7.3-b131
+[14:42:37] [Server thread/INFO]: [LibsDisguises] Loading server plugin LibsDisguises v11.0.13
+[14:42:37] [Server thread/INFO]: [MurderKnifes] Loading server plugin MurderKnifes v1.0.0
+[14:42:37] [Server thread/INFO]: [CustomGgBg] Loading server plugin CustomGgBg v1.0-SNAPSHOT
+[14:42:37] [Server thread/INFO]: [XConomy] Loading server plugin XConomy v2.26.3
+[14:42:37] [Server thread/INFO]: [TAB] Loading server plugin TAB v4.0.7
+[14:42:37] [Server thread/INFO]: [SkyWars] Loading server plugin SkyWars v1.0.0
+[14:42:37] [Server thread/INFO]: [SalorMurder] Loading server plugin SalorMurder v1.0.0
+[14:42:37] [Server thread/INFO]: [ParrotRemover] Loading server plugin ParrotRemover v1.0.0
+[14:42:37] [Server thread/INFO]: [LobbySecret] Loading server plugin LobbySecret v1.0.0
+[14:42:37] [Server thread/INFO]: [KitPvP] Loading server plugin KitPvP v1.0.0
+[14:42:37] [Server thread/INFO]: [HideAndSeek] Loading server plugin HideAndSeek v1.0
+[14:42:37] [Server thread/INFO]: [CustomHeads] Loading server plugin CustomHeads v3.0.7
+[14:42:37] [Server thread/INFO]: [ChatEx] Loading server plugin ChatEx v3.3.0
+[14:42:37] [Server thread/INFO]: [BedWars] Loading server plugin BedWars v1.0.0
+[14:42:37] [Server thread/INFO]: [ArmorStandEditor] Loading server plugin ArmorStandEditor v1.16-24
+[14:42:37] [Server thread/INFO]: [AdvancedBan] Loading server plugin AdvancedBan v2.3.0
+[14:42:37] [Server thread/INFO]: Server permissions file permissions.yml is empty, ignoring it
+[14:42:37] [Server thread/INFO]: [ProtocolLib] Enabling ProtocolLib v5.4.0
+[14:42:37] [Server thread/INFO]: [LuckPerms] Enabling LuckPerms v5.5.91
+[14:42:37] [Server thread/INFO]:         __    
+[14:42:37] [Server thread/INFO]:   |    |__)   LuckPerms v5.5.91
+[14:42:37] [Server thread/INFO]:   |___ |      Running on Bukkit - Paper
+[14:42:37] [Server thread/INFO]: 
+[14:42:37] [Server thread/INFO]: [LuckPerms] Loading storage provider... [H2]
+[14:42:38] [Server thread/INFO]: [LuckPerms] Loading internal permission managers...
+[14:42:38] [Server thread/INFO]: [LuckPerms] Performing initial data load...
+[14:42:38] [Server thread/INFO]: [LuckPerms] Successfully enabled. (took 1371ms)
+[14:42:38] [Server thread/INFO]: [Vault] Enabling Vault v1.7.3-b131
+[14:42:38] [Server thread/INFO]: [Vault] [Permission] SuperPermissions loaded as backup permission system.
+[14:42:38] [Server thread/INFO]: [Vault] Enabled Version 1.7.3-b131
+[14:42:39] [Server thread/INFO]: [LuckPerms] Registered Vault permission & chat hook.
+[14:42:39] [Server thread/INFO]: [XConomy] Enabling XConomy v2.26.3
+[14:42:39] [Server thread/INFO]: [XConomy] UUID-Mode: Default
+[14:42:39] [Server thread/INFO]: [XConomy] Language: ENGLISH
+[14:42:39] [Server thread/INFO]: [XConomy] Saving method - SQLite
+[14:42:39] [Server thread/INFO]: [XConomy] SQLite successfully connected
+[14:42:39] [Server thread/INFO]: [XConomy] XConomy successfully enabled
+[14:42:39] [Server thread/INFO]: [XConomy] ===== YiC =====
+[14:42:39] [Server thread/INFO]: Preparing level "world"
+[14:42:40] [Server thread/INFO]: Preparing start region for dimension minecraft:overworld
+[14:42:40] [Server thread/INFO]: Time elapsed: 227 ms
+[14:42:40] [Server thread/INFO]: Preparing start region for dimension minecraft:the_nether
+[14:42:40] [Server thread/INFO]: Time elapsed: 27 ms
+[14:42:40] [Server thread/INFO]: Preparing start region for dimension minecraft:the_end
+[14:42:40] [Server thread/INFO]: Time elapsed: 17 ms
+[14:42:40] [Server thread/INFO]: [packetevents] Enabling packetevents v2.14.0
+[14:42:40] [packetevents-update-check-thread/INFO]: [packetevents] Checking for updates, please wait...
+[14:42:40] [Server thread/INFO]: [Party] Enabling Party v1.0.0
+[14:42:40] [Server thread/INFO]: [Party] Party has been enabled!
+[14:42:40] [Server thread/INFO]: [LibsDisguises] Enabling LibsDisguises v11.0.13
+[14:42:40] [Server thread/INFO]: [LibsDisguises] File Name: LibsDisguises-11.0.13-Free.jar
+[14:42:40] [Server thread/INFO]: [LibsDisguises] Discovered nms version (LD: v1_19_R2) (MC: 1.19.3)
+[14:42:40] [Server thread/INFO]: [LibsDisguises] Jenkins Build: #1695
+[14:42:40] [Server thread/INFO]: [LibsDisguises] Build Date: 07/11/2025 07:53
+[14:42:40] [Server thread/INFO]: [LibsDisguises] Build Hash: e48e4d4b~1
+[14:42:40] [Server thread/WARN]: [LibsDisguises] You are running an older minor version of Minecraft, you are currently using 1.19.3, consider updating to 1.19.4
+[14:42:40] [Server thread/WARN]: [LibsDisguises] Your version of Minecraft will not be supported in the future.
+[14:42:40] [Server thread/INFO]: [LibsDisguises] If you own the plugin, place the premium jar downloaded from https://www.spigotmc.org/resources/libs-disguises.32453/ in plugins/LibsDisguises/
+[14:42:40] [Server thread/INFO]: [LibsDisguises] You are running the free version, commands limited to non-players and operators. (Console, Command Blocks, Admins)
+[14:42:40] [Server thread/INFO]: [LibsDisguises] Config 'TallSelfDisguises' is set to 'SCALED', LD will hide oversized disguises from self disguise. https://www.spigotmc.org/wiki/lib-s-disguises-faq/#tall-disguises-self-disguises
+[14:42:40] [packetevents-update-check-thread/INFO]: [packetevents] You are running the latest release: 2.14.0
+[14:42:41] [Server thread/INFO]: [packetevents] Loading block mappings for V_1_19_3/10...
+[14:42:41] [Server thread/INFO]: [packetevents] Finished loading block mappings for V_1_19_3/10 in 324.4303ms
+[14:42:43] [Server thread/INFO]: [LibsDisguises] Config is up to date!
+[14:42:43] [Server thread/INFO]: [MurderKnifes] Enabling MurderKnifes v1.0.0
+[14:42:43] [Server thread/INFO]: [MurderKnifes] MurderKnifes has been enabled!
+[14:42:43] [Server thread/INFO]: [CustomGgBg] Enabling CustomGgBg v1.0-SNAPSHOT
+[14:42:43] [Server thread/WARN]: [CustomGgBg] Could not save ggOptions.yml to plugins\CustomGgBg\ggOptions.yml because ggOptions.yml already exists.
+[14:42:43] [Server thread/WARN]: [CustomGgBg] Could not save specialOptions.yml to plugins\CustomGgBg\specialOptions.yml because specialOptions.yml already exists.
+[14:42:43] [Server thread/WARN]: [CustomGgBg] Could not save boughtOptions.yml to plugins\CustomGgBg\boughtOptions.yml because boughtOptions.yml already exists.
+[14:42:43] [Server thread/INFO]: [CustomGgBg] CustomGgBg has been enabled!
+[14:42:43] [Server thread/INFO]: [TAB] Enabling TAB v4.0.7
+[14:42:43] [Server thread/INFO]: [TAB] Enabled in 181ms
+[14:42:43] [Server thread/INFO]: [SkyWars] Enabling SkyWars v1.0.0
+[14:42:43] [Server thread/WARN]: [SkyWars] Invalid material for chestplate: null
+[14:42:43] [Server thread/WARN]: [SkyWars] Invalid material for leggings: null
+[14:42:43] [Server thread/WARN]: [SkyWars] Invalid material for boots: null
+[14:42:43] [Server thread/WARN]: [SkyWars] Invalid material for itemInMainHand: null
+[14:42:43] [Server thread/WARN]: [SkyWars] Invalid material for itemInOffHand: null
+[14:42:43] [Server thread/WARN]: [SkyWars] Invalid material for chestplate: null
+[14:42:43] [Server thread/WARN]: [SkyWars] Invalid material for leggings: null
+[14:42:43] [Server thread/WARN]: [SkyWars] Invalid material for boots: null
+[14:42:43] [Server thread/WARN]: [SkyWars] Invalid material for itemInMainHand: null
+[14:42:43] [Server thread/WARN]: [SkyWars] Invalid material for itemInOffHand: null
+[14:42:43] [Server thread/WARN]: [SkyWars] Invalid material for chestplate: null
+[14:42:43] [Server thread/WARN]: [SkyWars] Invalid material for leggings: null
+[14:42:43] [Server thread/WARN]: [SkyWars] Invalid material for boots: null
+[14:42:43] [Server thread/WARN]: [SkyWars] Invalid material for itemInMainHand: null
+[14:42:43] [Server thread/WARN]: [SkyWars] Invalid material for itemInOffHand: null
+[14:42:43] [Server thread/INFO]: [SkyWars] SkyWars has been enabled!
+[14:42:43] [Server thread/INFO]: [SalorMurder] Enabling SalorMurder v1.0.0
+[14:42:44] [Server thread/INFO]: Preparing start region for dimension minecraft:watermurder
+[14:42:44] [Server thread/INFO]: Time elapsed: 308 ms
+[14:42:44] [Server thread/INFO]: [SalorMurder] SalorMurder has been enabled!
+[14:42:44] [Server thread/INFO]: [ParrotRemover] Enabling ParrotRemover v1.0.0
+[14:42:44] [Server thread/INFO]: [ParrotRemover] ParrotRemover has been enabled!
+[14:42:44] [Server thread/INFO]: [LobbySecret] Enabling LobbySecret v1.0.0
+[14:42:44] [Server thread/INFO]: [LobbySecret] LobbySecret has been enabled!
+[14:42:44] [Server thread/INFO]: [KitPvP] Enabling KitPvP v1.0.0
+[14:42:44] [Server thread/WARN]: [KitPvP] Could not save stats.yml to plugins\KitPvP\stats.yml because stats.yml already exists.
+[14:42:45] [Server thread/INFO]: [KitPvP] KitPvP has been enabled!
+[14:42:45] [Server thread/INFO]: [HideAndSeek] Enabling HideAndSeek v1.0
+[14:42:45] [Server thread/INFO]: [HideAndSeek] HideAndSeek has been enabled!
+[14:42:45] [Server thread/INFO]: [CustomHeads] Enabling CustomHeads v3.0.7*
+[14:42:45] [Server thread/INFO]: [CustomHeads] Using LATEST as Version Handler
+[14:42:45] [Server thread/INFO]: [CustomHeads] Warning : Hrm. Seems like CustomHeads wasn't tested on this Minecraft Version (v1_19_R2) yet...
+[14:42:45] [Server thread/INFO]: [CustomHeads] Warning : Feel free to join my Discord to know when it gets updated
+[14:42:45] [Server thread/INFO]: [ChatEx] Enabling ChatEx v3.3.0
+[14:42:45] [Server thread/INFO]: [ChatEx] Successfully hooked into: LuckPerms
+[14:42:45] [Server thread/INFO]: [ChatEx] Loading RGB ColorCodes!
+[14:42:45] [Server thread/INFO]: [ChatEx] Thanks for using bstats, it was enabled!
+[14:42:45] [Server thread/INFO]: [ChatEx] Is now enabled!
+[14:42:45] [Server thread/INFO]: [BedWars] Enabling BedWars v1.0.0
+[14:42:45] [Server thread/INFO]: [BedWars] BedWars has been enabled!
+[14:42:45] [Server thread/INFO]: [ArmorStandEditor] Enabling ArmorStandEditor v1.16-24
+[14:42:45] [Server thread/INFO]: [AdvancedBan] Enabling AdvancedBan v2.3.0
+[14:42:45] [Server thread/INFO]: [me.leoko.advancedban.shaded.com.zaxxer.hikari.HikariDataSource] HikariPool-1 - Starting...
+[14:42:46] [Server thread/INFO]: [me.leoko.advancedban.shaded.com.zaxxer.hikari.pool.PoolBase] HikariPool-1 - Driver does not support get/set network timeout for connections. (feature not supported)
+[14:42:46] [Server thread/INFO]: [me.leoko.advancedban.shaded.com.zaxxer.hikari.HikariDataSource] HikariPool-1 - Start completed.
+[14:42:46] [Server thread/INFO]: 
  
 []=====[Enabling AdvancedBan]=====[]
 | Information:
@@ -195,29 +195,238 @@ java.io.IOException: The handle is invalid
 |   You have the newest version
 []================================[]
  
-[15:50:25] [Server thread/INFO]: Running delayed init tasks
-[15:50:25] [Craft Scheduler Thread - 4 - ChatEx/INFO]: [ChatEx] Checking for update...
-[15:50:25] [Server thread/INFO]: Done (17.775s)! For help, type "help"
-[15:50:25] [Server thread/INFO]: Timings Reset
-[15:50:25] [Craft Scheduler Thread - 0 - Vault/INFO]: [Vault] Checking for Updates ... 
-[15:50:25] [Craft Scheduler Thread - 3 - XConomy/INFO]: [XConomy] Is the latest version
-[15:50:26] [Craft Scheduler Thread - 0 - Vault/INFO]: [Vault] No new version available
-[15:50:26] [Craft Scheduler Thread - 4 - ChatEx/INFO]: [ChatEx] Version installed is 3.3.0
-[15:50:26] [Craft Scheduler Thread - 4 - ChatEx/INFO]: [ChatEx] Latest version found online is 3.3.0
-[15:50:26] [Craft Scheduler Thread - 4 - ChatEx/INFO]: [ChatEx] No update found.
-[15:50:33] [User Authenticator #0/INFO]: UUID of player WolfDrache is 2e1b18f7-ac8f-444a-9567-42869d6c640a
-[15:50:33] [User Authenticator #1/INFO]: UUID of player DrachenWolf is 7eb8f369-6582-48a8-8412-d45c838843a1
-[15:50:34] [Server thread/INFO]: WolfDrache[/127.0.0.1:50209] logged in with entity id 241 at ([world]-27.5, 76.0, 270.5)
-[15:50:34] [Server thread/INFO]: DrachenWolf[/127.0.0.1:50214] logged in with entity id 243 at ([world]-27.5, 76.0, 270.5)
-[15:52:08] [Server thread/INFO]: WolfDrache issued server command: /coins
-[15:52:33] [Server thread/INFO]: WolfDrache issued server command: /coins DrachenWolf
-[16:19:22] [Server thread/INFO]: Stopping the server
-[16:19:22] [Server thread/INFO]: Stopping server
-[16:19:22] [Server thread/INFO]: [AdvancedBan] Disabling AdvancedBan v2.3.0
-[16:19:22] [Server thread/INFO]: [hsqldb.db.HSQLDBA1A824814C.ENGINE] Database closed
-[16:19:22] [Server thread/INFO]: [me.leoko.advancedban.shaded.com.zaxxer.hikari.HikariDataSource] HikariPool-1 - Shutdown initiated...
-[16:19:22] [Server thread/INFO]: [me.leoko.advancedban.shaded.com.zaxxer.hikari.HikariDataSource] HikariPool-1 - Shutdown completed.
-[16:19:22] [Server thread/INFO]: 
+[14:42:46] [Server thread/INFO]: Running delayed init tasks
+[14:42:46] [Craft Scheduler Thread - 4 - ChatEx/INFO]: [ChatEx] Checking for update...
+[14:42:46] [Server thread/INFO]: Done (17.922s)! For help, type "help"
+[14:42:46] [Server thread/INFO]: Timings Reset
+[14:42:46] [Craft Scheduler Thread - 2 - Vault/INFO]: [Vault] Checking for Updates ... 
+[14:42:46] [Craft Scheduler Thread - 3 - XConomy/INFO]: [XConomy] Is the latest version
+[14:42:46] [Craft Scheduler Thread - 2 - Vault/INFO]: [Vault] No new version available
+[14:42:46] [Craft Scheduler Thread - 4 - ChatEx/INFO]: [ChatEx] Version installed is 3.3.0
+[14:42:46] [Craft Scheduler Thread - 4 - ChatEx/INFO]: [ChatEx] Latest version found online is 3.3.0
+[14:42:46] [Craft Scheduler Thread - 4 - ChatEx/INFO]: [ChatEx] No update found.
+[14:43:03] [User Authenticator #0/INFO]: UUID of player DrachenWolf is 7eb8f369-6582-48a8-8412-d45c838843a1
+[14:43:03] [Server thread/INFO]: DrachenWolf[/127.0.0.1:52536] logged in with entity id 228 at ([world]-27.5, 76.0, 270.5)
+[14:43:12] [User Authenticator #0/INFO]: UUID of player WolfDrache is 2e1b18f7-ac8f-444a-9567-42869d6c640a
+[14:43:12] [Server thread/INFO]: WolfDrache[/127.0.0.1:52545] logged in with entity id 271 at ([world]-27.5, 76.0, 270.5)
+[14:43:23] [Server thread/INFO]: WolfDrache lost connection: Disconnected
+[14:43:26] [User Authenticator #0/INFO]: UUID of player WolfDrache is 2e1b18f7-ac8f-444a-9567-42869d6c640a
+[14:43:26] [Server thread/INFO]: WolfDrache[/127.0.0.1:52557] logged in with entity id 278 at ([world]-27.5, 76.0, 270.5)
+[14:44:28] [Server thread/INFO]: WolfDrache lost connection: Disconnected
+[14:46:11] [User Authenticator #1/INFO]: UUID of player WolfDrache is 2e1b18f7-ac8f-444a-9567-42869d6c640a
+[14:46:11] [Server thread/INFO]: WolfDrache[/127.0.0.1:55722] logged in with entity id 279 at ([world]-27.5, 76.0, 270.5)
+[14:46:51] [Server thread/INFO]: WolfDrache issued server command: /gamemode creative
+[14:47:02] [Server thread/INFO]: WolfDrache issued server command: /give WolfDrache minecraft:flint
+[14:51:38] [Server thread/INFO]: Showing new actionbar title for WolfDrache
+[14:52:46] [Server thread/INFO]: WolfDrache issued server command: /money DrachenWolf
+[14:52:58] [Server thread/INFO]: WolfDrache issued server command: /coins DrachenWolf
+[14:56:59] [Server thread/INFO]: WolfDrache issued server command: /money give Wolfdrache 10000
+[14:57:05] [Server thread/INFO]: WolfDrache issued server command: /money give WolfDrache 10000
+[15:03:13] [Server thread/INFO]: WolfDrache lost connection: Disconnected
+[15:04:22] [User Authenticator #2/INFO]: UUID of player WolfDrache is 2e1b18f7-ac8f-444a-9567-42869d6c640a
+[15:04:22] [Server thread/INFO]: WolfDrache[/127.0.0.1:58736] logged in with entity id 282 at ([world]-27.5, 76.0, 270.5)
+[15:04:35] [Server thread/INFO]: WolfDrache issued server command: /gamemode spectator
+[15:04:59] [Server thread/INFO]: WolfDrache issued server command: /gamemode adventure
+[15:05:10] [Server thread/INFO]: WolfDrache issued server command: /give WolfDrache minecraft:flint
+[15:05:12] [Server thread/INFO]: Showing new actionbar title for WolfDrache
+[15:05:30] [Server thread/INFO]: Preparing start region for dimension minecraft:bedwars3
+[15:05:31] [Server thread/INFO]: Time elapsed: 70 ms
+[15:05:37] [Server thread/INFO]: WolfDrache issued server command: /give WolfDrache minecraft:flint
+[15:05:39] [Server thread/INFO]: Showing new actionbar title for WolfDrache
+[15:05:48] [Server thread/INFO]: WolfDrache issued server command: /gamemode spectator
+[15:05:53] [Server thread/INFO]: WolfDrache issued server command: /gamemode survival
+[15:06:05] [Server thread/INFO]: WolfDrache issued server command: /mobloc
+[15:06:18] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk system to halt for world 'bedwars3'
+[15:06:18] [Server thread/INFO]: [ChunkHolderManager] Halted chunk system for world 'bedwars3'
+[15:06:23] [Server thread/INFO]: WolfDrache issued server command: /mobloc
+[15:08:41] [Server thread/INFO]: Preparing start region for dimension minecraft:bedwars3
+[15:08:41] [Server thread/INFO]: Time elapsed: 14 ms
+[15:08:52] [Server thread/INFO]: WolfDrache issued server command: /start
+[15:09:04] [Server thread/INFO]: WolfDrache issued server command: /gamemode spectator
+[15:09:18] [Server thread/INFO]: WolfDrache issued server command: /gamemode survival
+[15:09:35] [Server thread/INFO]: WolfDrache lost connection: Disconnected
+[15:09:35] [Server thread/ERROR]: Could not pass event PlayerChangedWorldEvent to LobbySecret v1.0.0
+java.lang.NullPointerException: Cannot read field "selectedPet" because "petData" is null
+	at com.wolfdrache.lobbysecret.General.gadgets.Pets.PetManager.spawnSelectedPet(PetManager.java:94) ~[LobbySecret-1.0.0.jar:?]
+	at com.wolfdrache.lobbysecret.General.listener.LobbyProtectionListener.onPlayerWorldChangeLobby(LobbyProtectionListener.java:211) ~[LobbySecret-1.0.0.jar:?]
+	at com.destroystokyo.paper.event.executor.asm.generated.GeneratedEventExecutor210.execute(Unknown Source) ~[?:?]
+	at org.bukkit.plugin.EventExecutor$2.execute(EventExecutor.java:77) ~[paper-api-1.19.3-R0.1-SNAPSHOT.jar:?]
+	at co.aikar.timings.TimedEventExecutor.execute(TimedEventExecutor.java:80) ~[paper-api-1.19.3-R0.1-SNAPSHOT.jar:git-Paper-448]
+	at org.bukkit.plugin.RegisteredListener.callEvent(RegisteredListener.java:70) ~[paper-api-1.19.3-R0.1-SNAPSHOT.jar:?]
+	at io.papermc.paper.plugin.manager.PaperEventManager.callEvent(PaperEventManager.java:54) ~[paper-1.19.3.jar:git-Paper-448]
+	at io.papermc.paper.plugin.manager.PaperPluginManagerImpl.callEvent(PaperPluginManagerImpl.java:126) ~[paper-1.19.3.jar:git-Paper-448]
+	at org.bukkit.plugin.SimplePluginManager.callEvent(SimplePluginManager.java:615) ~[paper-api-1.19.3-R0.1-SNAPSHOT.jar:?]
+	at net.minecraft.server.players.PlayerList.respawn(PlayerList.java:944) ~[paper-1.19.3.jar:git-Paper-448]
+	at net.minecraft.server.players.PlayerList.respawn(PlayerList.java:773) ~[paper-1.19.3.jar:git-Paper-448]
+	at org.bukkit.craftbukkit.v1_19_R2.entity.CraftPlayer.teleport(CraftPlayer.java:1357) ~[paper-1.19.3.jar:git-Paper-448]
+	at org.bukkit.craftbukkit.v1_19_R2.entity.CraftPlayer.teleport(CraftPlayer.java:1223) ~[paper-1.19.3.jar:git-Paper-448]
+	at org.bukkit.craftbukkit.v1_19_R2.entity.CraftEntity.teleport(CraftEntity.java:548) ~[paper-1.19.3.jar:git-Paper-448]
+	at com.wolfdrache.bedwars.manager.RoundManager.leavePlayer(RoundManager.java:249) ~[BedWars-1.0.0.jar:?]
+	at com.wolfdrache.bedwars.listener.PlayerListener.onPlayerQuit(PlayerListener.java:76) ~[BedWars-1.0.0.jar:?]
+	at com.destroystokyo.paper.event.executor.asm.generated.GeneratedEventExecutor330.execute(Unknown Source) ~[?:?]
+	at org.bukkit.plugin.EventExecutor$2.execute(EventExecutor.java:77) ~[paper-api-1.19.3-R0.1-SNAPSHOT.jar:?]
+	at co.aikar.timings.TimedEventExecutor.execute(TimedEventExecutor.java:80) ~[paper-api-1.19.3-R0.1-SNAPSHOT.jar:git-Paper-448]
+	at org.bukkit.plugin.RegisteredListener.callEvent(RegisteredListener.java:70) ~[paper-api-1.19.3-R0.1-SNAPSHOT.jar:?]
+	at io.papermc.paper.plugin.manager.PaperEventManager.callEvent(PaperEventManager.java:54) ~[paper-1.19.3.jar:git-Paper-448]
+	at io.papermc.paper.plugin.manager.PaperPluginManagerImpl.callEvent(PaperPluginManagerImpl.java:126) ~[paper-1.19.3.jar:git-Paper-448]
+	at org.bukkit.plugin.SimplePluginManager.callEvent(SimplePluginManager.java:615) ~[paper-api-1.19.3-R0.1-SNAPSHOT.jar:?]
+	at net.minecraft.server.players.PlayerList.remove(PlayerList.java:578) ~[paper-1.19.3.jar:git-Paper-448]
+	at net.minecraft.server.players.PlayerList.remove(PlayerList.java:563) ~[paper-1.19.3.jar:git-Paper-448]
+	at net.minecraft.server.network.ServerGamePacketListenerImpl.onDisconnect(ServerGamePacketListenerImpl.java:2119) ~[?:?]
+	at net.minecraft.server.network.ServerGamePacketListenerImpl.onDisconnect(ServerGamePacketListenerImpl.java:2098) ~[?:?]
+	at net.minecraft.network.Connection.handleDisconnection(Connection.java:777) ~[?:?]
+	at net.minecraft.server.network.ServerConnectionListener.tick(ServerConnectionListener.java:253) ~[?:?]
+	at net.minecraft.server.MinecraftServer.tickChildren(MinecraftServer.java:1565) ~[paper-1.19.3.jar:git-Paper-448]
+	at net.minecraft.server.dedicated.DedicatedServer.tickChildren(DedicatedServer.java:447) ~[paper-1.19.3.jar:git-Paper-448]
+	at net.minecraft.server.MinecraftServer.tickServer(MinecraftServer.java:1397) ~[paper-1.19.3.jar:git-Paper-448]
+	at net.minecraft.server.MinecraftServer.runServer(MinecraftServer.java:1173) ~[paper-1.19.3.jar:git-Paper-448]
+	at net.minecraft.server.MinecraftServer.lambda$spin$0(MinecraftServer.java:316) ~[paper-1.19.3.jar:git-Paper-448]
+	at java.lang.Thread.run(Thread.java:1583) ~[?:?]
+[15:09:41] [Server thread/INFO]: DrachenWolf issued server command: /gamemode spectator
+[15:09:49] [Server thread/INFO]: DrachenWolf issued server command: /gamemode survival
+[15:09:50] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk system to halt for world 'bedwars3'
+[15:09:50] [Server thread/INFO]: [ChunkHolderManager] Halted chunk system for world 'bedwars3'
+[15:10:45] [Server thread/INFO]: DrachenWolf lost connection: Disconnected
+[15:12:14] [User Authenticator #3/INFO]: UUID of player DrachenWolf is 7eb8f369-6582-48a8-8412-d45c838843a1
+[15:12:14] [Server thread/INFO]: DrachenWolf[/127.0.0.1:61196] logged in with entity id 537 at ([world]-27.5, 76.0, 270.5)
+[15:12:15] [User Authenticator #3/INFO]: UUID of player WolfDrache is 2e1b18f7-ac8f-444a-9567-42869d6c640a
+[15:12:15] [Server thread/INFO]: WolfDrache[/127.0.0.1:61199] logged in with entity id 538 at ([world]-27.5, 76.0, 270.5)
+[15:12:22] [Server thread/INFO]: Preparing start region for dimension minecraft:bedwars3
+[15:12:22] [Server thread/INFO]: Time elapsed: 11 ms
+[15:12:50] [Server thread/INFO]: WolfDrache issued server command: /kill @e[type=minecraft:armor_stand,dx=10,dy=10,dz=10]
+[15:12:53] [Server thread/INFO]: WolfDrache issued server command: /kill @e[type=minecraft:armor_stand,dx=10,dy=10,dz=10]
+[15:13:03] [Server thread/INFO]: WolfDrache issued server command: /kill @e[type=minecraft:armor_stand,dx=10,dy=10,dz=10]
+[15:13:05] [Server thread/INFO]: WolfDrache issued server command: /kill @e[type=minecraft:armor_stand,dx=10,dy=10,dz=10]
+[15:13:15] [Server thread/INFO]: WolfDrache issued server command: /kill @e[type=minecraft:armor_stand,dx=10,dy=10,dz=10]
+[15:13:18] [Server thread/INFO]: WolfDrache issued server command: /kill @e[type=minecraft:armor_stand,dx=10,dy=10,dz=10]
+[15:13:19] [Server thread/INFO]: WolfDrache issued server command: /kill @e[type=minecraft:armor_stand,dx=10,dy=10,dz=10]
+[15:13:21] [Server thread/INFO]: WolfDrache issued server command: /kill @e[type=minecraft:armor_stand,dx=10,dy=10,dz=10]
+[15:13:23] [Server thread/INFO]: WolfDrache issued server command: /kill @e[type=minecraft:armor_stand,dx=10,dy=10,dz=10]
+[15:13:32] [Server thread/INFO]: WolfDrache issued server command: /kill @e[type=minecraft:armor_stand,dx=10,dy=10,dz=10]
+[15:13:36] [Server thread/INFO]: WolfDrache issued server command: /kill @e[type=minecraft:armor_stand,dx=10,dy=10,dz=10]
+[15:13:37] [Server thread/INFO]: WolfDrache issued server command: /kill @e[type=minecraft:armor_stand,dx=10,dy=10,dz=10]
+[15:13:39] [Server thread/INFO]: WolfDrache issued server command: /kill @e[type=minecraft:armor_stand,dx=10,dy=10,dz=10]
+[15:13:47] [Server thread/INFO]: WolfDrache issued server command: /kill @e[type=minecraft:armor_stand,dx=10,dy=10,dz=10]
+[15:14:02] [Server thread/INFO]: WolfDrache issued server command: /kill @e[type=minecraft:armor_stand,dx=10,dy=10,dz=10]
+[15:14:04] [Server thread/INFO]: WolfDrache issued server command: /kill @e[type=minecraft:armor_stand,dx=10,dy=10,dz=10]
+[15:14:06] [Server thread/INFO]: WolfDrache issued server command: /kill @e[type=minecraft:armor_stand,dx=10,dy=10,dz=10]
+[15:14:16] [Server thread/INFO]: WolfDrache issued server command: /kill @e[type=minecraft:armor_stand,dx=10,dy=10,dz=10]
+[15:14:24] [Server thread/INFO]: WolfDrache issued server command: /kill @e[type=minecraft:armor_stand,dx=10,dy=10,dz=10]
+[15:14:26] [Server thread/INFO]: WolfDrache issued server command: /kill @e[type=minecraft:armor_stand,dx=10,dy=10,dz=10]
+[15:14:27] [Server thread/INFO]: WolfDrache issued server command: /kill @e[type=minecraft:armor_stand,dx=10,dy=10,dz=10]
+[15:14:29] [Server thread/INFO]: WolfDrache issued server command: /kill @e[type=minecraft:armor_stand,dx=10,dy=10,dz=10]
+[15:14:44] [Server thread/INFO]: WolfDrache issued server command: /teamtool BUILDER
+[15:14:48] [Server thread/WARN]: WolfDrache moved too quickly! 16.511992884224938,9.0,16.77410559844631
+[15:14:48] [Server thread/WARN]: WolfDrache moved too quickly! 16.511992884224938,9.0,16.77410559844631
+[15:14:50] [Server thread/INFO]: WolfDrache issued server command: /teamtool BUILDER
+[15:14:55] [Server thread/WARN]: A manual (plugin-induced) save has been detected while server is configured to auto-save. This may affect performance.
+[15:14:55] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk system to halt for world 'bedwars3'
+[15:14:55] [Server thread/INFO]: [ChunkHolderManager] Halted chunk system for world 'bedwars3'
+[15:14:55] [Server thread/INFO]: [ChunkHolderManager] Saving all chunkholders for world 'bedwars3'
+[15:14:55] [Server thread/INFO]: [ChunkHolderManager] Saved 0 block chunks, 24 entity chunks, 0 poi chunks in world 'bedwars3' in 0,01s
+[15:14:58] [Server thread/INFO]: Preparing start region for dimension minecraft:elemental
+[15:14:58] [Server thread/INFO]: Time elapsed: 23 ms
+[15:15:32] [Server thread/INFO]: WolfDrache issued server command: /teamtool BUILDER
+[15:15:38] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk system to halt for world 'elemental'
+[15:15:38] [Server thread/INFO]: [ChunkHolderManager] Halted chunk system for world 'elemental'
+[15:15:38] [Server thread/INFO]: [ChunkHolderManager] Saving all chunkholders for world 'elemental'
+[15:15:38] [Server thread/INFO]: [ChunkHolderManager] Saved 280 block chunks, 11 entity chunks, 0 poi chunks in world 'elemental' in 0,07s
+[15:15:47] [Server thread/INFO]: Preparing start region for dimension minecraft:starstreet
+[15:15:47] [Server thread/INFO]: Time elapsed: 17 ms
+[15:16:00] [Server thread/INFO]: WolfDrache issued server command: /teamtool BUILDER
+[15:16:05] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk system to halt for world 'starstreet'
+[15:16:05] [Server thread/INFO]: [ChunkHolderManager] Halted chunk system for world 'starstreet'
+[15:16:05] [Server thread/INFO]: [ChunkHolderManager] Saving all chunkholders for world 'starstreet'
+[15:16:05] [Server thread/INFO]: [ChunkHolderManager] Saved 0 block chunks, 31 entity chunks, 0 poi chunks in world 'starstreet' in 0,01s
+[15:16:07] [Server thread/INFO]: Preparing start region for dimension minecraft:bwcastle
+[15:16:07] [Server thread/INFO]: Time elapsed: 18 ms
+[15:16:12] [Server thread/INFO]: WolfDrache issued server command: /teamtool BUILDER
+[15:16:16] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk system to halt for world 'bwcastle'
+[15:16:16] [Server thread/INFO]: [ChunkHolderManager] Halted chunk system for world 'bwcastle'
+[15:16:16] [Server thread/INFO]: [ChunkHolderManager] Saving all chunkholders for world 'bwcastle'
+[15:16:16] [Server thread/INFO]: [ChunkHolderManager] Saved 0 block chunks, 14 entity chunks, 0 poi chunks in world 'bwcastle' in 0,01s
+[15:22:04] [Server thread/INFO]: WolfDrache issued server command: /armorstandpose
+[15:22:08] [Server thread/INFO]: WolfDrache issued server command: /armorstandpose all
+[15:24:52] [Server thread/INFO]: WolfDrache issued server command: /give WolfDrache minecraft:flint
+[15:36:58] [Server thread/INFO]: Showing new actionbar title for WolfDrache
+[15:36:59] [Server thread/INFO]: Showing new actionbar title for WolfDrache
+[15:38:00] [Server thread/INFO]: Showing new actionbar title for WolfDrache
+[15:39:44] [Server thread/INFO]: Showing new actionbar title for WolfDrache
+[15:40:22] [Server thread/INFO]: Showing new actionbar title for WolfDrache
+[15:40:25] [Server thread/INFO]: WolfDrache lost connection: Disconnected
+[15:40:56] [User Authenticator #4/INFO]: UUID of player WolfDrache is 2e1b18f7-ac8f-444a-9567-42869d6c640a
+[15:40:56] [Server thread/INFO]: WolfDrache[/127.0.0.1:53251] logged in with entity id 922 at ([world]-27.5, 76.0, 270.5)
+[15:41:02] [Server thread/INFO]: WolfDrache issued server command: /give WolfDrache minecraft:flint
+[15:42:31] [Async Chat Thread - #6/INFO]: Admin | WolfDrache: l
+[15:42:35] [Async Chat Thread - #5/INFO]: Admin | WolfDrache: &tt
+[15:42:39] [Async Chat Thread - #5/INFO]: Admin | WolfDrache: n
+[15:42:50] [Async Chat Thread - #6/INFO]: Admin | WolfDrache: test
+[16:03:31] [Server thread/INFO]: Showing new actionbar title for WolfDrache
+[16:03:32] [Server thread/INFO]: Showing new actionbar title for WolfDrache
+[16:03:32] [Server thread/INFO]: Showing new actionbar title for WolfDrache
+[16:03:32] [Server thread/INFO]: Showing new actionbar title for WolfDrache
+[16:03:32] [Server thread/INFO]: Showing new actionbar title for WolfDrache
+[16:03:33] [Server thread/INFO]: Showing new actionbar title for WolfDrache
+[16:03:33] [Server thread/INFO]: Showing new actionbar title for WolfDrache
+[16:03:34] [Server thread/INFO]: Showing new actionbar title for WolfDrache
+[16:03:34] [Server thread/INFO]: Showing new actionbar title for WolfDrache
+[16:03:34] [Server thread/INFO]: Showing new actionbar title for WolfDrache
+[16:15:41] [Server thread/INFO]: Showing new actionbar title for WolfDrache
+[16:15:45] [Server thread/INFO]: Showing new actionbar title for WolfDrache
+[16:15:46] [Server thread/INFO]: Showing new actionbar title for WolfDrache
+[16:15:47] [Server thread/INFO]: Showing new actionbar title for WolfDrache
+[16:15:49] [Server thread/INFO]: Showing new actionbar title for WolfDrache
+[16:15:50] [Server thread/INFO]: Showing new actionbar title for WolfDrache
+[16:15:54] [Server thread/INFO]: WolfDrache issued server command: /mobloc
+[16:15:58] [Server thread/INFO]: WolfDrache issued server command: /mobloc
+[16:16:01] [Server thread/INFO]: Showing new actionbar title for WolfDrache
+[16:16:02] [Server thread/INFO]: Showing new actionbar title for WolfDrache
+[16:16:02] [Server thread/INFO]: Showing new actionbar title for WolfDrache
+[16:16:02] [Server thread/INFO]: Showing new actionbar title for WolfDrache
+[16:16:06] [Server thread/INFO]: WolfDrache issued server command: /mobloc
+[16:16:29] [Server thread/INFO]: WolfDrache issued server command: /mobloc
+[16:16:39] [Server thread/INFO]: WolfDrache issued server command: /mobloc
+[16:16:45] [Server thread/INFO]: WolfDrache issued server command: /mobloc
+[16:16:53] [Server thread/INFO]: WolfDrache issued server command: /mobloc
+[16:16:57] [Server thread/INFO]: WolfDrache issued server command: /mobloc
+[16:17:01] [Server thread/INFO]: WolfDrache issued server command: /mobloc
+[16:17:49] [Server thread/INFO]: WolfDrache issued server command: /mobloc
+[16:17:56] [Server thread/INFO]: Showing new actionbar title for WolfDrache
+[16:17:57] [Server thread/INFO]: Showing new actionbar title for WolfDrache
+[16:17:58] [Server thread/INFO]: Showing new actionbar title for WolfDrache
+[16:18:03] [Server thread/INFO]: WolfDrache issued server command: /mobloc
+[16:18:30] [Server thread/INFO]: WolfDrache issued server command: /mobloc
+[16:18:41] [Server thread/INFO]: Showing new actionbar title for WolfDrache
+[16:18:43] [Server thread/INFO]: WolfDrache issued server command: /mobloc
+[16:18:50] [Server thread/INFO]: WolfDrache issued server command: /mobloc
+[16:19:54] [Server thread/INFO]: Showing new actionbar title for WolfDrache
+[16:19:55] [Server thread/INFO]: Showing new actionbar title for WolfDrache
+[16:19:55] [Server thread/INFO]: Showing new actionbar title for WolfDrache
+[16:19:55] [Server thread/INFO]: Showing new actionbar title for WolfDrache
+[16:19:58] [Server thread/INFO]: Showing new actionbar title for WolfDrache
+[16:20:07] [Server thread/INFO]: WolfDrache issued server command: /armorstandpose head
+[16:20:11] [Server thread/INFO]: Showing new actionbar title for WolfDrache
+[16:20:14] [Server thread/INFO]: WolfDrache issued server command: /armorstandpose head
+[16:20:17] [Server thread/INFO]: Showing new actionbar title for WolfDrache
+[16:20:18] [Server thread/INFO]: Showing new actionbar title for WolfDrache
+[16:20:19] [Server thread/INFO]: Showing new actionbar title for WolfDrache
+[16:20:22] [Server thread/INFO]: WolfDrache issued server command: /armorstandpose head
+[16:20:25] [Server thread/INFO]: WolfDrache issued server command: /armorstandpose head
+[16:20:40] [Server thread/INFO]: WolfDrache issued server command: /armorstandpose head
+[16:20:44] [Server thread/INFO]: WolfDrache issued server command: /armorstandpose head
+[16:21:16] [Server thread/INFO]: Showing new actionbar title for WolfDrache
+[16:21:19] [Server thread/INFO]: Showing new actionbar title for WolfDrache
+[16:21:24] [Server thread/INFO]: WolfDrache issued server command: /mobloc
+[16:21:28] [Server thread/INFO]: WolfDrache issued server command: /mobloc
+[16:22:18] [Server thread/INFO]: WolfDrache lost connection: Disconnected
+[16:22:22] [Server thread/INFO]: DrachenWolf lost connection: Disconnected
+[16:26:41] [Server thread/INFO]: Stopping the server
+[16:26:41] [Server thread/INFO]: Stopping server
+[16:26:41] [Server thread/INFO]: [AdvancedBan] Disabling AdvancedBan v2.3.0
+[16:26:41] [Server thread/INFO]: [hsqldb.db.HSQLDBA1A824814C.ENGINE] Database closed
+[16:26:41] [Server thread/INFO]: [me.leoko.advancedban.shaded.com.zaxxer.hikari.HikariDataSource] HikariPool-1 - Shutdown initiated...
+[16:26:41] [Server thread/INFO]: [me.leoko.advancedban.shaded.com.zaxxer.hikari.HikariDataSource] HikariPool-1 - Shutdown completed.
+[16:26:41] [Server thread/INFO]: 
  
 []=====[Disabling AdvancedBan]=====[]
 | Information:
@@ -231,105 +440,69 @@ java.io.IOException: The handle is invalid
 | Twitter: @LeokoGar
 []================================[]
  
-[16:19:23] [Server thread/INFO]: [ArmorStandEditor] Disabling ArmorStandEditor v1.16-24
-[16:19:23] [Server thread/INFO]: [BedWars] Disabling BedWars v1.0.0
-[16:19:23] [Server thread/ERROR]: Error occurred (in the plugin loader) while disabling BedWars v1.0.0 (Is it up to date?)
-java.util.ConcurrentModificationException: null
-	at java.util.HashMap$HashIterator.nextNode(HashMap.java:1605) ~[?:?]
-	at java.util.HashMap$KeyIterator.next(HashMap.java:1628) ~[?:?]
-	at com.wolfdrache.bedwars.manager.StatsManager.saveAllPlayerStats(StatsManager.java:94) ~[BedWars-1.0.0.jar:?]
-	at com.wolfdrache.bedwars.BedWars.onDisable(BedWars.java:233) ~[BedWars-1.0.0.jar:?]
-	at org.bukkit.plugin.java.JavaPlugin.setEnabled(JavaPlugin.java:281) ~[paper-api-1.19.3-R0.1-SNAPSHOT.jar:?]
-	at io.papermc.paper.plugin.manager.PaperPluginInstanceManager.disablePlugin(PaperPluginInstanceManager.java:227) ~[paper-1.19.3.jar:git-Paper-448]
-	at io.papermc.paper.plugin.manager.PaperPluginInstanceManager.disablePlugins(PaperPluginInstanceManager.java:151) ~[paper-1.19.3.jar:git-Paper-448]
-	at io.papermc.paper.plugin.manager.PaperPluginManagerImpl.disablePlugins(PaperPluginManagerImpl.java:92) ~[paper-1.19.3.jar:git-Paper-448]
-	at org.bukkit.plugin.SimplePluginManager.disablePlugins(SimplePluginManager.java:528) ~[paper-api-1.19.3-R0.1-SNAPSHOT.jar:?]
-	at org.bukkit.craftbukkit.v1_19_R2.CraftServer.disablePlugins(CraftServer.java:491) ~[paper-1.19.3.jar:git-Paper-448]
-	at net.minecraft.server.MinecraftServer.stopServer(MinecraftServer.java:944) ~[paper-1.19.3.jar:git-Paper-448]
-	at net.minecraft.server.dedicated.DedicatedServer.stopServer(DedicatedServer.java:804) ~[paper-1.19.3.jar:git-Paper-448]
-	at net.minecraft.server.MinecraftServer.runServer(MinecraftServer.java:1212) ~[paper-1.19.3.jar:git-Paper-448]
-	at net.minecraft.server.MinecraftServer.lambda$spin$0(MinecraftServer.java:316) ~[paper-1.19.3.jar:git-Paper-448]
-	at java.lang.Thread.run(Thread.java:1583) ~[?:?]
-[16:19:23] [Server thread/INFO]: [ChatEx] Disabling ChatEx v3.3.0
-[16:19:23] [Server thread/INFO]: [ChatEx] Is now disabled!
-[16:19:23] [Server thread/INFO]: [CustomGgBg] Disabling CustomGgBg v1.0-SNAPSHOT
-[16:19:23] [Server thread/INFO]: [CustomGgBg] CustomGgBg has been disabled!
-[16:19:23] [Server thread/INFO]: [CustomHeads] Disabling CustomHeads v3.0.7
-[16:19:23] [Server thread/INFO]: [HideAndSeek] Disabling HideAndSeek v1.0
-[16:19:23] [Server thread/ERROR]: Error occurred (in the plugin loader) while disabling HideAndSeek v1.0 (Is it up to date?)
-java.util.ConcurrentModificationException: null
-	at java.util.HashMap$HashIterator.nextNode(HashMap.java:1605) ~[?:?]
-	at java.util.HashMap$KeyIterator.next(HashMap.java:1628) ~[?:?]
-	at de.wolfdrache.hideandseek.manager.StatsManager.saveAllPlayerStats(StatsManager.java:113) ~[HideAndSeek-1.0.jar:?]
-	at de.wolfdrache.hideandseek.HideAndSeek.onDisable(HideAndSeek.java:171) ~[HideAndSeek-1.0.jar:?]
-	at org.bukkit.plugin.java.JavaPlugin.setEnabled(JavaPlugin.java:281) ~[paper-api-1.19.3-R0.1-SNAPSHOT.jar:?]
-	at io.papermc.paper.plugin.manager.PaperPluginInstanceManager.disablePlugin(PaperPluginInstanceManager.java:227) ~[paper-1.19.3.jar:git-Paper-448]
-	at io.papermc.paper.plugin.manager.PaperPluginInstanceManager.disablePlugins(PaperPluginInstanceManager.java:151) ~[paper-1.19.3.jar:git-Paper-448]
-	at io.papermc.paper.plugin.manager.PaperPluginManagerImpl.disablePlugins(PaperPluginManagerImpl.java:92) ~[paper-1.19.3.jar:git-Paper-448]
-	at org.bukkit.plugin.SimplePluginManager.disablePlugins(SimplePluginManager.java:528) ~[paper-api-1.19.3-R0.1-SNAPSHOT.jar:?]
-	at org.bukkit.craftbukkit.v1_19_R2.CraftServer.disablePlugins(CraftServer.java:491) ~[paper-1.19.3.jar:git-Paper-448]
-	at net.minecraft.server.MinecraftServer.stopServer(MinecraftServer.java:944) ~[paper-1.19.3.jar:git-Paper-448]
-	at net.minecraft.server.dedicated.DedicatedServer.stopServer(DedicatedServer.java:804) ~[paper-1.19.3.jar:git-Paper-448]
-	at net.minecraft.server.MinecraftServer.runServer(MinecraftServer.java:1212) ~[paper-1.19.3.jar:git-Paper-448]
-	at net.minecraft.server.MinecraftServer.lambda$spin$0(MinecraftServer.java:316) ~[paper-1.19.3.jar:git-Paper-448]
-	at java.lang.Thread.run(Thread.java:1583) ~[?:?]
-[16:19:23] [Server thread/INFO]: [KitPvP] Disabling KitPvP v1.0.0
-[16:19:23] [Server thread/INFO]: [KitPvP] KitPvP has been disabled!
-[16:19:23] [Server thread/INFO]: [LobbySecret] Disabling LobbySecret v1.0.0
-[16:19:23] [Server thread/INFO]: [LobbySecret] LobbySecret has been disabled!
-[16:19:23] [Server thread/INFO]: [ParrotRemover] Disabling ParrotRemover v1.0.0
-[16:19:23] [Server thread/INFO]: [ParrotRemover] ParrotRemover has been disabled!
-[16:19:23] [Server thread/INFO]: [SalorMurder] Disabling SalorMurder v1.0.0
-[16:19:23] [Server thread/INFO]: [SalorMurder] SalorMurder has been disabled!
-[16:19:23] [Server thread/INFO]: [SkyWars] Disabling SkyWars v1.0.0
-[16:19:23] [Server thread/INFO]: [SkyWars] SkyWars has been disabled!
-[16:19:23] [Server thread/INFO]: [TAB] Disabling TAB v4.0.7
-[16:19:23] [Server thread/INFO]: [TAB] Disabled in 3ms
-[16:19:23] [Server thread/INFO]: [XConomy] Disabling XConomy v2.26.3
-[16:19:23] [Server thread/INFO]: [XConomy] XConomy successfully disabled
-[16:19:23] [Server thread/INFO]: [MurderKnifes] Disabling MurderKnifes v1.0.0
-[16:19:23] [Server thread/INFO]: [MurderKnifes] MurderKnifes has been disabled!
-[16:19:23] [Server thread/INFO]: [LibsDisguises] Disabling LibsDisguises v11.0.13
-[16:19:23] [Server thread/INFO]: [Vault] Disabling Vault v1.7.3-b131
-[16:19:23] [Server thread/INFO]: [Party] Disabling Party v1.0.0
-[16:19:23] [Server thread/INFO]: [Party] Party has been disabled!
-[16:19:23] [Server thread/INFO]: [packetevents] Disabling packetevents v2.14.0
-[16:19:23] [Server thread/INFO]: [LuckPerms] Disabling LuckPerms v5.5.91
-[16:19:23] [Server thread/INFO]: [LuckPerms] Starting shutdown process...
-[16:19:23] [Server thread/INFO]: [LuckPerms] Closing storage...
-[16:19:23] [Server thread/INFO]: [LuckPerms] Goodbye!
-[16:19:23] [Server thread/INFO]: [ProtocolLib] Disabling ProtocolLib v5.4.0
-[16:19:23] [Server thread/INFO]: Saving players
-[16:19:23] [Server thread/INFO]: WolfDrache lost connection: Server closed
-[16:19:23] [Server thread/INFO]: WolfDrache left the game
-[16:19:23] [Server thread/INFO]: DrachenWolf lost connection: Server closed
-[16:19:23] [Server thread/INFO]: DrachenWolf left the game
-[16:19:23] [Server thread/INFO]: Saving worlds
-[16:19:23] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:overworld
-[16:19:23] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk system to halt for world 'world'
-[16:19:23] [Server thread/INFO]: [ChunkHolderManager] Halted chunk system for world 'world'
-[16:19:23] [Server thread/INFO]: [ChunkHolderManager] Saving all chunkholders for world 'world'
-[16:19:23] [Server thread/INFO]: [ChunkHolderManager] Saved 0 block chunks, 42 entity chunks, 0 poi chunks in world 'world' in 0,01s
-[16:19:23] [Server thread/INFO]: ThreadedAnvilChunkStorage (world): All chunks are saved
-[16:19:23] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world_nether]'/minecraft:the_nether
-[16:19:23] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk system to halt for world 'world_nether'
-[16:19:23] [Server thread/INFO]: [ChunkHolderManager] Halted chunk system for world 'world_nether'
-[16:19:23] [Server thread/INFO]: [ChunkHolderManager] Saving all chunkholders for world 'world_nether'
-[16:19:23] [Server thread/INFO]: [ChunkHolderManager] Saved 0 block chunks, 10 entity chunks, 0 poi chunks in world 'world_nether' in 0,00s
-[16:19:23] [Server thread/INFO]: ThreadedAnvilChunkStorage (DIM-1): All chunks are saved
-[16:19:23] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world_the_end]'/minecraft:the_end
-[16:19:23] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk system to halt for world 'world_the_end'
-[16:19:23] [Server thread/INFO]: [ChunkHolderManager] Halted chunk system for world 'world_the_end'
-[16:19:23] [Server thread/INFO]: [ChunkHolderManager] Saving all chunkholders for world 'world_the_end'
-[16:19:23] [Server thread/INFO]: [ChunkHolderManager] Saved 10 block chunks, 0 entity chunks, 0 poi chunks in world 'world_the_end' in 0,01s
-[16:19:23] [Server thread/INFO]: ThreadedAnvilChunkStorage (DIM1): All chunks are saved
-[16:19:23] [Server thread/INFO]: Saving chunks for level 'ServerLevel[watermurder]'/minecraft:watermurder
-[16:19:23] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk system to halt for world 'watermurder'
-[16:19:23] [Server thread/INFO]: [ChunkHolderManager] Halted chunk system for world 'watermurder'
-[16:19:23] [Server thread/INFO]: [ChunkHolderManager] Saving all chunkholders for world 'watermurder'
-[16:19:23] [Server thread/INFO]: [ChunkHolderManager] Saved 0 block chunks, 0 entity chunks, 0 poi chunks in world 'watermurder' in 0,00s
-[16:19:23] [Server thread/INFO]: ThreadedAnvilChunkStorage (watermurder): All chunks are saved
-[16:19:23] [Server thread/INFO]: ThreadedAnvilChunkStorage: All dimensions are saved
-[16:19:23] [Server thread/INFO]: Flushing Chunk IO
-[16:19:23] [Server thread/INFO]: Closing Thread Pool
-[16:19:23] [Server thread/INFO]: Closing Server
+[16:26:41] [Server thread/INFO]: [ArmorStandEditor] Disabling ArmorStandEditor v1.16-24
+[16:26:41] [Server thread/INFO]: [BedWars] Disabling BedWars v1.0.0
+[16:26:41] [Server thread/INFO]: [BedWars] BedWars has been disabled!
+[16:26:41] [Server thread/INFO]: [ChatEx] Disabling ChatEx v3.3.0
+[16:26:41] [Server thread/INFO]: [ChatEx] Is now disabled!
+[16:26:41] [Server thread/INFO]: [CustomHeads] Disabling CustomHeads v3.0.7
+[16:26:41] [Server thread/INFO]: [HideAndSeek] Disabling HideAndSeek v1.0
+[16:26:41] [Server thread/INFO]: [HideAndSeek] HideAndSeek has been disabled!
+[16:26:41] [Server thread/INFO]: [KitPvP] Disabling KitPvP v1.0.0
+[16:26:41] [Server thread/INFO]: [KitPvP] KitPvP has been disabled!
+[16:26:41] [Server thread/INFO]: [LobbySecret] Disabling LobbySecret v1.0.0
+[16:26:41] [Server thread/INFO]: [LobbySecret] LobbySecret has been disabled!
+[16:26:41] [Server thread/INFO]: [ParrotRemover] Disabling ParrotRemover v1.0.0
+[16:26:41] [Server thread/INFO]: [ParrotRemover] ParrotRemover has been disabled!
+[16:26:41] [Server thread/INFO]: [SalorMurder] Disabling SalorMurder v1.0.0
+[16:26:41] [Server thread/INFO]: [SalorMurder] SalorMurder has been disabled!
+[16:26:41] [Server thread/INFO]: [SkyWars] Disabling SkyWars v1.0.0
+[16:26:41] [Server thread/INFO]: [SkyWars] SkyWars has been disabled!
+[16:26:41] [Server thread/INFO]: [TAB] Disabling TAB v4.0.7
+[16:26:41] [Server thread/INFO]: [TAB] Disabled in 0ms
+[16:26:41] [Server thread/INFO]: [XConomy] Disabling XConomy v2.26.3
+[16:26:41] [Server thread/INFO]: [XConomy] XConomy successfully disabled
+[16:26:41] [Server thread/INFO]: [CustomGgBg] Disabling CustomGgBg v1.0-SNAPSHOT
+[16:26:41] [Server thread/INFO]: [CustomGgBg] CustomGgBg has been disabled!
+[16:26:41] [Server thread/INFO]: [MurderKnifes] Disabling MurderKnifes v1.0.0
+[16:26:41] [Server thread/INFO]: [MurderKnifes] MurderKnifes has been disabled!
+[16:26:41] [Server thread/INFO]: [LibsDisguises] Disabling LibsDisguises v11.0.13
+[16:26:41] [Server thread/INFO]: [Vault] Disabling Vault v1.7.3-b131
+[16:26:41] [Server thread/INFO]: [Party] Disabling Party v1.0.0
+[16:26:41] [Server thread/INFO]: [Party] Party has been disabled!
+[16:26:41] [Server thread/INFO]: [packetevents] Disabling packetevents v2.14.0
+[16:26:41] [Server thread/INFO]: [LuckPerms] Disabling LuckPerms v5.5.91
+[16:26:41] [Server thread/INFO]: [LuckPerms] Starting shutdown process...
+[16:26:41] [Server thread/INFO]: [LuckPerms] Closing storage...
+[16:26:41] [Server thread/INFO]: [LuckPerms] Goodbye!
+[16:26:41] [Server thread/INFO]: [ProtocolLib] Disabling ProtocolLib v5.4.0
+[16:26:41] [Server thread/INFO]: Saving players
+[16:26:41] [Server thread/INFO]: Saving worlds
+[16:26:41] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:overworld
+[16:26:41] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk system to halt for world 'world'
+[16:26:41] [Server thread/INFO]: [ChunkHolderManager] Halted chunk system for world 'world'
+[16:26:41] [Server thread/INFO]: [ChunkHolderManager] Saving all chunkholders for world 'world'
+[16:26:41] [Server thread/INFO]: [ChunkHolderManager] Saved 0 block chunks, 42 entity chunks, 0 poi chunks in world 'world' in 0,01s
+[16:26:41] [Server thread/INFO]: ThreadedAnvilChunkStorage (world): All chunks are saved
+[16:26:41] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world_nether]'/minecraft:the_nether
+[16:26:41] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk system to halt for world 'world_nether'
+[16:26:41] [Server thread/INFO]: [ChunkHolderManager] Halted chunk system for world 'world_nether'
+[16:26:41] [Server thread/INFO]: [ChunkHolderManager] Saving all chunkholders for world 'world_nether'
+[16:26:41] [Server thread/INFO]: [ChunkHolderManager] Saved 0 block chunks, 10 entity chunks, 0 poi chunks in world 'world_nether' in 0,00s
+[16:26:41] [Server thread/INFO]: ThreadedAnvilChunkStorage (DIM-1): All chunks are saved
+[16:26:41] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world_the_end]'/minecraft:the_end
+[16:26:41] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk system to halt for world 'world_the_end'
+[16:26:41] [Server thread/INFO]: [ChunkHolderManager] Halted chunk system for world 'world_the_end'
+[16:26:41] [Server thread/INFO]: [ChunkHolderManager] Saving all chunkholders for world 'world_the_end'
+[16:26:41] [Server thread/INFO]: [ChunkHolderManager] Saved 10 block chunks, 0 entity chunks, 0 poi chunks in world 'world_the_end' in 0,00s
+[16:26:41] [Server thread/INFO]: ThreadedAnvilChunkStorage (DIM1): All chunks are saved
+[16:26:41] [Server thread/INFO]: Saving chunks for level 'ServerLevel[watermurder]'/minecraft:watermurder
+[16:26:41] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk system to halt for world 'watermurder'
+[16:26:41] [Server thread/INFO]: [ChunkHolderManager] Halted chunk system for world 'watermurder'
+[16:26:41] [Server thread/INFO]: [ChunkHolderManager] Saving all chunkholders for world 'watermurder'
+[16:26:41] [Server thread/INFO]: [ChunkHolderManager] Saved 0 block chunks, 0 entity chunks, 0 poi chunks in world 'watermurder' in 0,00s
+[16:26:41] [Server thread/INFO]: ThreadedAnvilChunkStorage (watermurder): All chunks are saved
+[16:26:41] [Server thread/INFO]: ThreadedAnvilChunkStorage: All dimensions are saved
+[16:26:41] [Server thread/INFO]: Flushing Chunk IO
+[16:26:41] [Server thread/INFO]: Closing Thread Pool
+[16:26:41] [Server thread/INFO]: Closing Server
