@@ -2,30 +2,7 @@ reports:
   '1':
     reported: 7eb8f369-6582-48a8-8412-d45c838843a1
     reporter: 2e1b18f7-ac8f-444a-9567-42869d6c640a
-    category: sailorsmurder
-    reason: stats_boosting
-    message: ''
-    time: 06.11.2026 22:39:08
-    operator: 2e1b18f7-ac8f-444a-9567-42869d6c640a
-    handledTime: 06.11.2026 22:40:56
-    conclusion: Bann
-  '3':
-    reported: 7eb8f369-6582-48a8-8412-d45c838843a1
-    reporter: 7eb8f369-6582-48a8-8412-d45c838843a1
-    category: bedwars
-    reason: custom
-    message: test
-    time: 26.11.2026 12:56:40
-    operator: 7eb8f369-6582-48a8-8412-d45c838843a1
-    handledTime: 26.11.2026 12:56:59
-    conclusion: Inkorrekt
-  '4':
-    reported: 7eb8f369-6582-48a8-8412-d45c838843a1
-    reporter: 2e1b18f7-ac8f-444a-9567-42869d6c640a
-    category: hideandseek
+    category: skywars
     reason: hacking
-    message: xRay
-    time: 27.11.2026 15:36:48
-    operator: 2e1b18f7-ac8f-444a-9567-42869d6c640a
-    handledTime: 27.11.2026 15:37:05
-    conclusion: Bann
+    message: der xRayed
+    time: 01.12.2026 23:06:47

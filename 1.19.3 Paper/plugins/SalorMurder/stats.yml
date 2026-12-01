@@ -5,7 +5,7 @@
   murderersKilled: 19
   roundsWonMurderer: 19
   roundsWonInnocent: 4
-  roundsLostMurderer: 3
+  roundsLostMurderer: 4
   roundsLostInnocent: 4
   randomKills: 1
   coins: 270
@@ -15,8 +15,8 @@
   killedInnocents: 0
   murderersKilled: 2
   roundsWonMurderer: 5
-  roundsWonInnocent: 2
+  roundsWonInnocent: 3
   roundsLostMurderer: 20
   roundsLostInnocent: 18
   randomKills: 2
-  coins: 50
+  coins: 60

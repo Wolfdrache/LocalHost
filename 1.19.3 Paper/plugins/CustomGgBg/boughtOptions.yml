@@ -10,12 +10,17 @@
     - '&2&lGGs'
     - '&5&l2&3&leZ&5&l4&3&lme'
     - '&7&kW&7&n&o&lRentner&2&n&o&lGG&7&kW'
-    bgs: []
+    bgs:
+    - '&7&kW&7&n&o&lRentner&4&n&o&lBG&7&kW'
+    - '&4&lSchlechtes &c&lSpiel'
+    - '&7&kW&8&n&o&lWolfisches&4&n&o&lBG&7&kW'
   favorites:
     ggs:
     - '&2&lGGs'
     - '&2&lGG &5&leZ'
-    bgs: []
+    bgs:
+    - '&4&lSchlechtes &c&lSpiel'
+    - '&7&kW&7&n&o&lRentner&4&n&o&lBG&7&kW'
   selected:
     gg: '&a&lGG &6&lwp'
 2e1b18f7-ac8f-444a-9567-42869d6c640a:
@@ -24,9 +29,11 @@
     ggs: []
     bgs: []
   favorites:
-    ggs:
-    - '&2&lGG &5&leZ'
-    - '&7&kW&8&n&o&lWolfisches&2&n&o&lGG&7&kW'
-    - '&5&l2&3&leZ&5&l4&3&lme'
-    - '&2&lGGs'
-    bgs: []
+    ggs: []
+    bgs:
+    - '&4&lF&kuck&4&l!'
+    - '&c&lBad &4&lGame'
+    - '&3&lDefinitiv&4&lNEIN'
+    - '&7&lEs hat gelagged'
+    - '&7&kW&8&n&o&lWolfisches&4&n&o&lBG&7&kW'
+    - '&7&kW&6&n&o&lGöttliches&4&n&o&lBG&7&kW'
