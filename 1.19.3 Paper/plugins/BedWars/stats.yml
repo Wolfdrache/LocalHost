@@ -5,10 +5,10 @@
   bedsDestroyed: 36
   bedsLost: 35
   roundsPlayed: 64
-  wins: 70
+  wins: 71
   losses: 37
   killsWithMobs: 3
-  coins: 2535
+  coins: 2555
 7eb8f369-6582-48a8-8412-d45c838843a1:
   name: DrachenWolf
   kills: 5
@@ -17,7 +17,7 @@
   bedsLost: 53
   roundsPlayed: 160
   wins: 54
-  losses: 117
+  losses: 118
   killsWithMobs: 5
   coins: 555
 d60142c5-989c-4f8a-8e1f-be5a87a44cdf:
