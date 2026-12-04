@@ -1,0 +1,16 @@
+timers:
+  mapDuration: 300
+  combatDuration: 15
+  bossBarDuration: 10
+
+killReward: 5
+
+joinSign:
+- world: world
+  position: 140 73 50
+- world: world
+  position: 150 73 50
+
+leaveLocation:
+  world: world
+  position: -32 75 271

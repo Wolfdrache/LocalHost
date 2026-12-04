@@ -1,0 +1,6 @@
+floors:
+  - worldName: "world"
+    corner1: "-43 73 277"
+    corner2: "-37 73 271"
+    detectioncorner1: "-36.0 75 278.0"
+    detectioncorner2: "-43.0 79 271.0"

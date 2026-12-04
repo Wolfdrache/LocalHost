@@ -1,0 +1,15 @@
+7eb8f369-6582-48a8-8412-d45c838843a1:
+  progress:
+    LONGEST_KILL_STREAK: 2
+    KILL: 4
+    POINTS: 20
+  completedIds:
+  - '3'
+2e1b18f7-ac8f-444a-9567-42869d6c640a:
+  progress:
+    LONGEST_KILL_STREAK: 1
+    KILL: 5
+    POINTS: 25
+    ProjectileHits: 7
+  completedIds:
+  - '3'

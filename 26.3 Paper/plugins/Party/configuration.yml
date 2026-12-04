@@ -1,0 +1,16 @@
+2e1b18f7-ac8f-444a-9567-42869d6c640a:
+  name: WolfDrache
+  configuration:
+    msgMode: ALL
+    partyInviteMode: ALL
+    friendRequestMode: ALL
+    friendOnlineStatusMode: ALL
+7eb8f369-6582-48a8-8412-d45c838843a1:
+  name: DrachenWolf
+  coins:
+    spent: 8550
+  configuration:
+    msgMode: ALL
+    partyInviteMode: ALL
+    friendRequestMode: ALL
+    friendOnlineStatusMode: ALL

@@ -1,0 +1,70 @@
+name: Neptun
+number: 3
+icon:
+  ==: org.bukkit.inventory.ItemStack
+  v: 3218
+  type: TRIDENT
+armor:
+  leggings:
+    ==: org.bukkit.inventory.ItemStack
+    v: 3218
+    type: CHAINMAIL_LEGGINGS
+    meta:
+      ==: ItemMeta
+      meta-type: UNSPECIFIC
+      Unbreakable: true
+  boots:
+    ==: org.bukkit.inventory.ItemStack
+    v: 3218
+    type: CHAINMAIL_BOOTS
+    meta:
+      ==: ItemMeta
+      meta-type: UNSPECIFIC
+      Unbreakable: true
+items:
+  '0':
+    ==: org.bukkit.inventory.ItemStack
+    v: 3218
+    type: WOODEN_SWORD
+    meta:
+      ==: ItemMeta
+      meta-type: UNSPECIFIC
+      Unbreakable: true
+  '1':
+    ==: org.bukkit.inventory.ItemStack
+    v: 3218
+    type: TRIDENT
+    meta:
+      ==: ItemMeta
+      meta-type: UNSPECIFIC
+      enchants:
+        LOYALTY: 3
+      repair-cost: 1
+      Unbreakable: true
+  '2':
+    ==: org.bukkit.inventory.ItemStack
+    v: 3218
+    type: FISHING_ROD
+    meta:
+      ==: ItemMeta
+      meta-type: UNSPECIFIC
+      Unbreakable: true
+  '3':
+    ==: org.bukkit.inventory.ItemStack
+    v: 3218
+    type: GOLDEN_APPLE
+    amount: 3
+    meta:
+      ==: ItemMeta
+      meta-type: UNSPECIFIC
+      Unbreakable: true
+  '4':
+    ==: org.bukkit.inventory.ItemStack
+    v: 3218
+    type: WATER_BUCKET
+    meta:
+      ==: ItemMeta
+      meta-type: UNSPECIFIC
+      display-name: '{"color":"red","bold":"true","text":"Nicht Nutzbar"}'
+      Unbreakable: true
+cost: 750

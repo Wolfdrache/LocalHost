@@ -1,0 +1,6 @@
+name: "Arena"
+worldName: "kitarena"
+builder: "4nd1x"
+
+spawn: 0.5 28 0.5
+radius: 3

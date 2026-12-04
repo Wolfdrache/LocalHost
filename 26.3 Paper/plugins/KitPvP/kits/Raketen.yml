@@ -1,0 +1,335 @@
+name: Raketen
+number: 6
+icon:
+  ==: org.bukkit.inventory.ItemStack
+  v: 3218
+  type: FIREWORK_ROCKET
+armor:
+  helmet:
+    ==: org.bukkit.inventory.ItemStack
+    v: 3218
+    type: LEATHER_HELMET
+    meta:
+      ==: ItemMeta
+      meta-type: LEATHER_ARMOR
+      Unbreakable: true
+      color:
+        ==: Color
+        RED: 176
+        BLUE: 38
+        GREEN: 46
+  chestplate:
+    ==: org.bukkit.inventory.ItemStack
+    v: 3218
+    type: LEATHER_CHESTPLATE
+    meta:
+      ==: ItemMeta
+      meta-type: LEATHER_ARMOR
+      Unbreakable: true
+      color:
+        ==: Color
+        RED: 249
+        BLUE: 254
+        GREEN: 255
+  leggings:
+    ==: org.bukkit.inventory.ItemStack
+    v: 3218
+    type: LEATHER_LEGGINGS
+    meta:
+      ==: ItemMeta
+      meta-type: LEATHER_ARMOR
+      Unbreakable: true
+      color:
+        ==: Color
+        RED: 176
+        BLUE: 38
+        GREEN: 46
+  boots:
+    ==: org.bukkit.inventory.ItemStack
+    v: 3218
+    type: LEATHER_BOOTS
+    meta:
+      ==: ItemMeta
+      meta-type: LEATHER_ARMOR
+      Unbreakable: true
+      color:
+        ==: Color
+        RED: 249
+        BLUE: 254
+        GREEN: 255
+items:
+  '0':
+    ==: org.bukkit.inventory.ItemStack
+    v: 3218
+    type: WOODEN_AXE
+    meta:
+      ==: ItemMeta
+      meta-type: UNSPECIFIC
+      Unbreakable: true
+  '40':
+    ==: org.bukkit.inventory.ItemStack
+    v: 3218
+    type: FIREWORK_ROCKET
+    amount: 64
+    meta:
+      ==: ItemMeta
+      meta-type: FIREWORK
+      Unbreakable: true
+      firework-effects:
+      - ==: Firework
+        flicker: false
+        trail: false
+        colors:
+        - ==: Color
+          RED: 59
+          BLUE: 26
+          GREEN: 81
+        - ==: Color
+          RED: 40
+          BLUE: 151
+          GREEN: 118
+        - ==: Color
+          RED: 37
+          BLUE: 146
+          GREEN: 49
+        fade-colors: &id001 []
+        type: BALL
+      - ==: Firework
+        flicker: false
+        trail: false
+        colors:
+        - ==: Color
+          RED: 59
+          BLUE: 26
+          GREEN: 81
+        - ==: Color
+          RED: 40
+          BLUE: 151
+          GREEN: 118
+        - ==: Color
+          RED: 37
+          BLUE: 146
+          GREEN: 49
+        fade-colors: *id001
+        type: BALL
+      - ==: Firework
+        flicker: false
+        trail: false
+        colors:
+        - ==: Color
+          RED: 59
+          BLUE: 26
+          GREEN: 81
+        - ==: Color
+          RED: 40
+          BLUE: 151
+          GREEN: 118
+        - ==: Color
+          RED: 37
+          BLUE: 146
+          GREEN: 49
+        fade-colors: *id001
+        type: BALL
+      power: 1
+  '1':
+    ==: org.bukkit.inventory.ItemStack
+    v: 3218
+    type: CROSSBOW
+    meta:
+      ==: ItemMeta
+      meta-type: CROSSBOW
+      enchants:
+        MULTISHOT: 1
+      Unbreakable: true
+      charged: true
+      charged-projectiles:
+      - ==: org.bukkit.inventory.ItemStack
+        v: 3218
+        type: FIREWORK_ROCKET
+        amount: 64
+        meta:
+          ==: ItemMeta
+          meta-type: FIREWORK
+          firework-effects:
+          - ==: Firework
+            flicker: false
+            trail: false
+            colors:
+            - ==: Color
+              RED: 59
+              BLUE: 26
+              GREEN: 81
+            - ==: Color
+              RED: 40
+              BLUE: 151
+              GREEN: 118
+            - ==: Color
+              RED: 37
+              BLUE: 146
+              GREEN: 49
+            fade-colors: &id002 []
+            type: BALL
+          - ==: Firework
+            flicker: false
+            trail: false
+            colors:
+            - ==: Color
+              RED: 59
+              BLUE: 26
+              GREEN: 81
+            - ==: Color
+              RED: 40
+              BLUE: 151
+              GREEN: 118
+            - ==: Color
+              RED: 37
+              BLUE: 146
+              GREEN: 49
+            fade-colors: *id002
+            type: BALL
+          - ==: Firework
+            flicker: false
+            trail: false
+            colors:
+            - ==: Color
+              RED: 59
+              BLUE: 26
+              GREEN: 81
+            - ==: Color
+              RED: 40
+              BLUE: 151
+              GREEN: 118
+            - ==: Color
+              RED: 37
+              BLUE: 146
+              GREEN: 49
+            fade-colors: *id002
+            type: BALL
+          power: 1
+      - ==: org.bukkit.inventory.ItemStack
+        v: 3218
+        type: FIREWORK_ROCKET
+        amount: 64
+        meta:
+          ==: ItemMeta
+          meta-type: FIREWORK
+          firework-effects:
+          - ==: Firework
+            flicker: false
+            trail: false
+            colors:
+            - ==: Color
+              RED: 59
+              BLUE: 26
+              GREEN: 81
+            - ==: Color
+              RED: 40
+              BLUE: 151
+              GREEN: 118
+            - ==: Color
+              RED: 37
+              BLUE: 146
+              GREEN: 49
+            fade-colors: *id002
+            type: BALL
+          - ==: Firework
+            flicker: false
+            trail: false
+            colors:
+            - ==: Color
+              RED: 59
+              BLUE: 26
+              GREEN: 81
+            - ==: Color
+              RED: 40
+              BLUE: 151
+              GREEN: 118
+            - ==: Color
+              RED: 37
+              BLUE: 146
+              GREEN: 49
+            fade-colors: *id002
+            type: BALL
+          - ==: Firework
+            flicker: false
+            trail: false
+            colors:
+            - ==: Color
+              RED: 59
+              BLUE: 26
+              GREEN: 81
+            - ==: Color
+              RED: 40
+              BLUE: 151
+              GREEN: 118
+            - ==: Color
+              RED: 37
+              BLUE: 146
+              GREEN: 49
+            fade-colors: *id002
+            type: BALL
+          power: 1
+      - ==: org.bukkit.inventory.ItemStack
+        v: 3218
+        type: FIREWORK_ROCKET
+        amount: 64
+        meta:
+          ==: ItemMeta
+          meta-type: FIREWORK
+          firework-effects:
+          - ==: Firework
+            flicker: false
+            trail: false
+            colors:
+            - ==: Color
+              RED: 59
+              BLUE: 26
+              GREEN: 81
+            - ==: Color
+              RED: 40
+              BLUE: 151
+              GREEN: 118
+            - ==: Color
+              RED: 37
+              BLUE: 146
+              GREEN: 49
+            fade-colors: *id002
+            type: BALL
+          - ==: Firework
+            flicker: false
+            trail: false
+            colors:
+            - ==: Color
+              RED: 59
+              BLUE: 26
+              GREEN: 81
+            - ==: Color
+              RED: 40
+              BLUE: 151
+              GREEN: 118
+            - ==: Color
+              RED: 37
+              BLUE: 146
+              GREEN: 49
+            fade-colors: *id002
+            type: BALL
+          - ==: Firework
+            flicker: false
+            trail: false
+            colors:
+            - ==: Color
+              RED: 59
+              BLUE: 26
+              GREEN: 81
+            - ==: Color
+              RED: 40
+              BLUE: 151
+              GREEN: 118
+            - ==: Color
+              RED: 37
+              BLUE: 146
+              GREEN: 49
+            fade-colors: *id002
+            type: BALL
+          power: 1
+cost: 1000

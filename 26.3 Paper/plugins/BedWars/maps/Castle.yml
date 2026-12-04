@@ -1,0 +1,65 @@
+name: "Castle"
+worldName: "bwcastle"
+builder: "§eBuilder §7| Shyvs"
+
+neededPlayers: 2
+maxPlayersPerTeam: 4
+
+blockDistanceSpawns: 5
+trapRadius: 20
+suddenDeathRadius: 10
+forgeRadius: 1.5
+
+lobbyLocation: 176.5 115 -50.5 -90
+
+teams:
+  - color: blue
+    spawnPoint: 86.5 99 -50.5 -90
+    bedPosition:
+      - 87 109 -51
+      - 86 109 -51
+    forge: 86.5 98.5 -46.5
+    itemShop: 86.5 99 -55.5
+    upgradeShop: 81.5 99 -49.5 -90
+    perkShop: 81.5 99 -51.5 -90
+    
+  - color: yellow
+    spawnPoint: 176.5 99 -138.5
+    bedPosition:
+      - 176 109 -138
+      - 176 109 -139
+    forge: 172.5 98.5 -138.5
+    itemShop: 181.5 99 -138.5 90
+    upgradeShop: 175.5 99 -143.5
+    perkShop: 177.5 99 -143.5
+    
+  - color: red
+    spawnPoint: 264.5 99 -50.5 90
+    bedPosition:
+      - 263 109 -51
+      - 264 109 -51
+    forge: 264.5 98.5 -54.5
+    itemShop: 264.5 99 -45.5 180
+    upgradeShop: 269.5 99 -51.5 90
+    perkShop: 269.5 99 -49.5 90
+    
+  - color: green
+    spawnPoint: 176.5 99 37.5 180
+    bedPosition:
+      - 176 109 36
+      - 176 109 37
+    forge: 180.5 98.5 37.5
+    itemShop: 171.5 99 37.5 -90
+    upgradeShop: 177.5 99 42.5 180
+    perkShop: 175.5 99 42.5 180
+
+emeralds:
+  - 176.5 129 -50.5
+  - 176.5 115 -50.5
+  - 176.5 101 -50.5
+
+diamonds:
+  - 114.5 105 -112.5
+  - 114.5 105 11.5
+  - 238.5 105 11.5
+  - 238.5 105 -112.5
