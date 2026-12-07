@@ -1,0 +1,22 @@
+name: "WasserKuppel"
+worldName: "mWasserKuppeln"
+builder: "WolfDrache"
+
+escapeItemDistance: 10.0
+
+lobbyLocation: -29.5 50 -29.5 -45
+
+maps:
+  - spawnLocation: -18.5 54 -14
+    seekerSpawnLocation: -18.5 54 -22.5
+
+  - spawnLocation: -18.5 88 -14
+    seekerSpawnLocation: -18.5 88 -22.5
+
+disguiseOptions:
+  - "COW_SPAWN_EGG"
+  - "ZOMBIE_SPAWN_EGG"
+  - "DIRT"
+  - "STONE"
+  - "TALL_GRASS"
+  - "WHEAT"

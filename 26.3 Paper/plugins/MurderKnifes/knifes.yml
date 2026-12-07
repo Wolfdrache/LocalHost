@@ -1,0 +1,110 @@
+knifes:
+  - name: "§cStreitaxt"
+    material: IRON_AXE
+    price: 500
+    number: 1
+  - name: "§8Du kommst hier nicht rein :)"
+    material: IRON_DOOR
+    price: 1000
+    number: 2
+  - name: "§aKnüppel Panda-Edition"
+    material: BAMBOO
+    price: 750
+    number: 3
+  - name: "§6Königs-Zepter"
+    material: BLAZE_ROD
+    price: 1000
+    number: 4
+  - name: "§cJetzt gibt's auf's Fressbrett"
+    material: BONE
+    price: 850
+    number: 5
+  - name: "§eZeit zu sterben, Kollege"
+    material: CLOCK
+    price: 750
+    number: 6
+  - name: "§6Samurai-Schwert"
+    material: GOLDEN_SWORD
+    price: 1000
+    number: 7
+  - name: "§dWillst'n Stück Kuchen :) "
+    material: CAKE
+    price: 900
+    number: 8
+  - name: "§2Milch ist Gift!"
+    material: MILK_BUCKET
+    price: 700
+    number: 9
+  - name: "§cSchneewittchens Apfel"
+    material: APPLE
+    price: 650
+    number: 10
+  - name: "§3Taschenmesser"
+    material: SHEARS
+    price: 700
+    number: 11
+  - name: "§dAblenkungsmanöver"
+    material: FEATHER
+    price: 1000
+    number: 12
+  - name: "§3Schulbuch"
+    material: BOOK
+    price: 750
+    number: 13
+  - name: "§6Rostiges Messer"
+    material: NETHERITE_SWORD
+    price: 1250
+    number: 14
+  - name: "§6Jetzt gibt's auf die Rübe"
+    material: CARROT
+    price: 850
+    number: 15
+  - name: "§8Drachenfaust"
+    material: DRAGON_HEAD
+    price: 1250
+    number: 16
+  - name: "§4Achtung BOMBE!"
+    material: TNT
+    price: 1000
+    number: 17
+  - name: "§9Todesstrafe"
+    material: TOTEM_OF_UNDYING
+    price: 1000
+    number: 18
+  - name: "§9Steinzeitmesser"
+    material: FLINT
+    price: 750
+    number: 19
+  - name: "§6Du gehst mir auf den Keks"
+    material: COOKIE
+    price: 1000
+    number: 20
+  - name: "§cGottesschwert"
+    material: DIAMOND_SWORD
+    price: 1500
+    number: 21
+  - name: "§3Tritons Gabel"
+    material: TRIDENT
+    price: 1250
+    number: 22
+  - name: "§7Gräberschaufel"
+    material: STONE_SHOVEL
+    price: 950
+    number: 23
+  - name: "§x§7§A§7§A§5§2Opa Mümmels drittes Auge"
+    material: SPYGLASS
+    price: 1250
+    number: 24
+  - name: "§cKannibalenzeit"
+    material: MUTTON
+    price: 900
+    number: 25
+  - name: "§cIch Feature dich weg!"
+    material: SALMON
+    price: 1000
+    number: 26
+  - name: "§dAnzeigefehler! Ich bins nicht."
+    material: BARRIER
+    price: 1000
+    number: 27
+    

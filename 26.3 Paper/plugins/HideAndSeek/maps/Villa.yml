@@ -1,0 +1,26 @@
+name: "Villa"
+worldName: "hasvilla"
+builder: "4nd1x"
+
+escapeItemDistance: 25.0
+
+lobbyLocation: -261.5 65 -305.5
+
+maps:
+  - spawnLocation: -261.5 65 -305.5
+    seekerSpawnLocation: -261.5 65 -338.5
+      
+  - spawnLocation: -361.5 64 -305.5
+    seekerSpawnLocation: -361.5 64 -338.5
+
+disguiseOptions:
+  - MELON
+  - NOTE_BLOCK
+  - BOOKSHELF
+  - FLOWER_POT
+  - COBWEB
+  - HEAVY_WEIGHTED_PRESSURE_PLATE
+  - LIGHT_WEIGHTED_PRESSURE_PLATE
+  - CAKE
+  - CARVED_PUMPKIN
+  - CHEST

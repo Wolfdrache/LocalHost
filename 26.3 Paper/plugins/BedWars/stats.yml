@@ -1,25 +1,25 @@
 2e1b18f7-ac8f-444a-9567-42869d6c640a:
   name: WolfDrache
-  kills: 110
+  kills: 125
   deaths: 107
-  bedsDestroyed: 41
+  bedsDestroyed: 42
   bedsLost: 35
   roundsPlayed: 64
-  wins: 76
-  losses: 37
+  wins: 90
+  losses: 51
   killsWithMobs: 3
-  coins: 2745
+  coins: 3110
 7eb8f369-6582-48a8-8412-d45c838843a1:
   name: DrachenWolf
   kills: 6
-  deaths: 226
+  deaths: 241
   bedsDestroyed: 3
-  bedsLost: 58
+  bedsLost: 59
   roundsPlayed: 160
-  wins: 54
-  losses: 123
+  wins: 68
+  losses: 137
   killsWithMobs: 5
-  coins: 560
+  coins: 840
 d60142c5-989c-4f8a-8e1f-be5a87a44cdf:
   name: 4nd1x
   kills: 60

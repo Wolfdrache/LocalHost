@@ -44,12 +44,12 @@ scoreboard-teams:
 
 # https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Playerlist-Objective
 playerlist-objective:
-  enabled: true
+  enabled: false
   value: "%ping%"
-  fancy-value: "&7Ping: %ping%"
+  fancy-value: "&e%ping%"
   title: "TAB" # Only visible on Bedrock Edition
   render-type: INTEGER
-  disable-condition: '%world%=disabledworld'
+  disable-condition: '%world%!=world'
 
 # https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Belowname
 belowname-objective:

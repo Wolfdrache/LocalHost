@@ -1,0 +1,37 @@
+maxDisguiseOptions: 54
+hiderLives: 5
+minimumPlayers: 2
+nearRadius: 15
+
+time:
+  lobby: 60
+  hiding: 30
+  seeking: 300
+  ending: 30
+  event: 30
+  freeze: 5
+  escape: 1
+  disguiseCooldown: 10
+  glowing: 3
+  eventCooldown: 10
+
+weapon:
+  seeker:
+    hits: 15
+    damage: 2
+  hider:
+    hits: 10
+    damage: 1
+
+coins:
+  hiderFound: 5
+  seekerKilled: 10
+  hiderWins: 25
+  seekerWins: 5
+
+leaveLocation:
+  world: "world"
+  position: -32 75 271
+
+joinSign:
+  - position: -33 75 276
