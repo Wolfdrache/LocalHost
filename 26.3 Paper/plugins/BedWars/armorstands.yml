@@ -14,6 +14,9 @@ rank:
       chestplate:
         type: DIAMOND_CHESTPLATE
         enchanted: true
+        trim:
+          pattern: "SILENCE"
+          material: "REDSTONE"
       leggings:
         type: DIAMOND_LEGGINGS
       boots:

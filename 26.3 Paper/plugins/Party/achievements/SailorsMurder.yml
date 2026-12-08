@@ -1,7 +1,7 @@
 7eb8f369-6582-48a8-8412-d45c838843a1:
   progress:
-    ROUNDS_PLAYED: 57
-    POINTS: -60
+    ROUNDS_PLAYED: 61
+    POINTS: -85
     KIILS_AS_MURDER: 4
     MURDERERS_KILLED: 3
     ROUNDS_WON: 10
@@ -11,18 +11,19 @@
   - '5'
 2e1b18f7-ac8f-444a-9567-42869d6c640a:
   progress:
-    ROUNDS_PLAYED: 42
-    POINTS: 1200
-    KIILS_AS_MURDER: 21
-    MURDERERS_KILLED: 24
-    ROUNDS_WON: 32
-    INNOCENT_WINS: 9
-    MURDERER_WINS: 23
-    CLUES: 74
+    ROUNDS_PLAYED: 46
+    POINTS: 1325
+    KIILS_AS_MURDER: 22
+    MURDERERS_KILLED: 27
+    ROUNDS_WON: 36
+    INNOCENT_WINS: 12
+    MURDERER_WINS: 24
+    CLUES: 76
   completedIds:
   - '17'
   - '4'
   - '5'
   - '6'
+  - '8'
   - '11'
   - '14'

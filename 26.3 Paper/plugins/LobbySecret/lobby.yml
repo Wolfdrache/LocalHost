@@ -18,53 +18,63 @@ teleporterItems:
     developer: "&4Admin &7| 321Productions"
     lore: 
       - "&8(&cComming Soon&8)"
-    teleport: "-27.5 76 270.5 90 0"
+    teleport: "-119.5 28 63.5 90 0"
   4:
     material: "CAKE"
     name: "&2C&5o&6m&9m&au&bn&ci&dt&ey"
     lore: 
       - "&7Bringt dich in"
       - "&7den Community-Bereich"
-    teleport: "-27.5 76 270.5 90 0"
+    teleport: "-62.5 55 -90.5 -160 -15"
   8:
     material: "DIAMOND_CHESTPLATE"
     name: "&6KitPvP"
     developer: "&9Dev &7| WolfDrache"
-    teleport: "-27.5 76 270.5 90 0"
+    teleport: "-95.5 11 -1.5 -90 8"
   10:
     material: "IRON_SWORD"
     name: "&4Murder"
     developer: "&4Admin &7| 321Productions"
-    teleport: "-27.5 76 270.5 90 0"
+    lore: 
+      - "&8(&cReturning Soon&8)"
+      - "&8(&7Map-Support in &3Sailors&cMurder&8)"
+    teleport: "-20.5 33 -45.5 180 0"
   16:
     material: "GRASS_BLOCK"
     name: "&2SkyWars"
     lore: 
       - "&8(&cComming Soon&8)"
     developer: "&9Dev &7| WolfDrache"
-    teleport: "-32.5 75 271.5"
+    teleport: "-20.5 32 166.5 0 0"
   20: 
     material: "TRIDENT"
     name: "&3Sailors&cMurder"
     developer: "&9Dev &7| WolfDrache"
-    teleport: "-52.5 68 274.5 90"
+    teleport: "-39.5 23 -59.5 90 0"
   22: 
     material: "NETHER_STAR"
     name: "&eZurück zum Spawn"
     lore: 
       - "&7Bringt dich in die Mitte"
       - "&7der &3Lobby &7zurück."
-    teleport: "-27.5 76 270.5 90 0"
+    teleport: "-20.5 18 63.5 180 0"
+  24:
+    material: SUNFLOWER
+    name: "&6Coin&7-&6Leaderboard"
+    lore:
+      - "&7Bringt dich zu den reichsten"
+      - "&7Spielern des Servers!"
+    teleport: "-23.5 -5.5 194.5 -35 -6"
   27:
     material: "RED_BED"
     name: "&cBedWars"
     developer: "&9Dev &7| WolfDrache"
-    teleport: "-27.5 76 270.5 90 0"
+    teleport: "-70.5 17 15.5 90 0"
   35:
     material: "WARDEN_SPAWN_EGG"
     name: "&9HideAndSeek"
     developer: "&9Dev &7| WolfDrache"
-    teleport: "-27.5 76 270.5 90 0"
+    teleport: "86.5 32 63.5 -90 3"
   38:
     material: "GOLD_INGOT"
     name: "&5Premuim&7-&eShop"
@@ -73,7 +83,7 @@ teleporterItems:
       - ""
       - "&7Bringt dich zum"
       - "&7Premuim-Shop"
-    teleport: "-27.5 76 270.5 90 0"
+    teleport: "6.5 11 17.5 180 0"
   40:
     material: "PAINTING"
     name: "&aServermuseum"
@@ -82,11 +92,11 @@ teleporterItems:
       - ""
       - "&7Bringt dich zu unseren glorreichen Tagen"
       - "&7Unsere Geschichte: Von der Idee bis zur Entstehung"
-    teleport: "-27.5 76 270.5 90 0"
+    teleport: "-74.5 18 1.5 160 -10"
   42:
     material: "END_CRYSTAL"
     name: "&6Teamhalle"
     lore:
       - "&7Bringt dich" 
       - "&7zur Teamhalle"
-    teleport: "-27.5 76 270.5 90 0"
+    teleport: "175.5 25 -99.5 0 0"

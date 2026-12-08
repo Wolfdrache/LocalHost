@@ -1,13 +1,13 @@
 2e1b18f7-ac8f-444a-9567-42869d6c640a:
   progress:
     SECRETS: 6
-    COINS: 39455
+    COINS: 39640
     COINS_SPENT: 0
-    COIN_VALUE: 39455
+    COIN_VALUE: 39640
     TITLES: 0
     PETS: 0
     FRIEND: 1
-    TRAIN: 55
+    TRAIN: 58
   completedIds:
   - '18'
   - '2'
@@ -29,7 +29,7 @@
     PETS: 7
     SECRETS: 6
     TITLES: 1
-    TRAIN: 5
+    TRAIN: 6
   completedIds:
   - '2'
   - '3'
