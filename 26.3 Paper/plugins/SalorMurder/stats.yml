@@ -2,13 +2,13 @@
   name: WolfDrache
   killedDetectives: 22
   killedInnocents: 0
-  murderersKilled: 27
+  murderersKilled: 28
   roundsWonMurderer: 24
-  roundsWonInnocent: 12
+  roundsWonInnocent: 13
   roundsLostMurderer: 5
   roundsLostInnocent: 5
   randomKills: 1
-  coins: 490
+  coins: 505
 7eb8f369-6582-48a8-8412-d45c838843a1:
   name: DrachenWolf
   killedDetectives: 4
@@ -16,7 +16,7 @@
   murderersKilled: 3
   roundsWonMurderer: 6
   roundsWonInnocent: 4
-  roundsLostMurderer: 28
+  roundsLostMurderer: 29
   roundsLostInnocent: 23
   randomKills: 2
   coins: 95
