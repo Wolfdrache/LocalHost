@@ -1,9 +1,49 @@
 titles:
   1:
-    title: "§3Test1"
-    material: "DIAMOND"
-    price: -1
-  2:
-    title: "§9Test2"
-    material: "DIAMOND"
+    title: "§d§lChio Stinkt"
+    material: "ROTTEN_FLESH"
     price: 100
+  2:
+    title: "§3Layer 8 §4Error"
+    material: "REPEATING_COMMAND_BLOCK"
+    price: 250
+  3:
+    title: "§bHerzlichen Glückwunsch, Sie können lesen!"
+    material: "BOOK"
+    price: 250
+  4:
+    title: "§3Dauer-Student"
+    material: "LECTERN"
+    price: 250
+  5:
+    title: "§aMoin"
+    material: ""
+    price: 100
+  6:
+    title: "§6Wo ist mein Bier?"
+    material: "HONEY_BOTTLE"
+    price: 250
+  7:
+    title: "§4Steuerhinterzieher"
+    material: "EXPERIENCE_BOTTLE"
+    price: 500
+  8:
+    title: "§cFischstäbchen"
+    material: "COD"
+    price: 250
+  9:
+    title: "§7Ich bin zu alt für den Scheiß"
+    material: "DRIED_GHAST"
+    price: 250
+  10:
+    title: "§6Ich war reich :("
+    material: "GOLD_BLOCK"
+    price: 100000
+  11:
+    title: "§eEine kleine Spende"
+    material: "BREAD"
+    price: 50
+  12:
+    title: "§cDu Fossil"
+    material: "BRUSH"
+    price: 250
